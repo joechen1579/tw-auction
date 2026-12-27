@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>台股競拍公開資訊彙整</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap');
+  body { font-family:'Inter','Noto Sans TC',-apple-system,BlinkMacSystemFont,sans-serif; background-color:#f8fafc; color:#1e293b; line-height:1.6; }
+  .glass-header { background:#404040; }
+  .tab-active { background-color:#4338ca; color:#fff; }
+  .disclaimer { background:#fffbeb; border:1px solid #fcd34d; border-radius:12px; padding:10px 14px; font-size:13px; color:#78350f; }
+  /* 卡片展開後的三個模組內容 */
+  .detail h3 { font-size:15px; font-weight:800; color:#0f172a; margin:20px 0 8px; }
+  .detail h3:first-child { margin-top:0; }
+  .detail h4 { font-size:12px; font-weight:700; color:#64748b; margin:10px 0 2px; }
+  .detail .scroll { overflow-x:auto; }
+  .detail table { width:100%; border-collapse:collapse; font-size:13px; }
+  .detail th, .detail td { border:1px solid #e2e8f0; padding:6px 8px; text-align:left; vertical-align:top; }
+  .detail th { background:#f1f5f9; color:#475569; font-weight:700; }
+  .detail td.num, .detail th.num { text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+  .detail .note { font-size:12px; color:#64748b; margin-top:5px; }
+  .detail .empty { font-size:13px; color:#94a3b8; }
+  .detail ul { list-style:disc; margin:2px 0 6px; padding-left:18px; font-size:13px; }
+  .detail li { margin-bottom:4px; overflow-wrap:anywhere; }
+  .detail a { color:#4f46e5; text-decoration:none; }
+  .detail a:hover { text-decoration:underline; }
+  .detail .src { font-size:11px; white-space:nowrap; }
+  .detail .yes { color:#b45309; font-weight:700; white-space:nowrap; }
+  .detail .no { color:#475569; font-weight:700; white-space:nowrap; }
+  .detail .na { color:#94a3b8; font-weight:700; white-space:nowrap; }
+  .detail .links { font-size:12px; margin-top:8px; }
+</style>
+</head>
+<body class="text-slate-800 min-h-screen flex flex-col">
+
+  <header class="glass-header text-white shadow-lg">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-7">
+      <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight">台股競拍公開資訊彙整</h1>
+      <p class="text-slate-100/85 text-sm mt-1">
+        自動彙整「尚未結束競拍」之股票標的：競拍公告資料、證交所/櫃買同業本益比數據與客觀因子檢查表
+      </p>
+      <div class="mt-5 pt-4 border-t border-white/15 flex flex-wrap items-center justify-between gap-3 text-sm text-slate-100/80">
+        <div class="flex flex-wrap items-center gap-4">
+          <span>🕒 最後更新時間：<strong id="updated-at" class="text-white">--</strong></span>
+          <span>📅 基準日期：<strong id="reference-date" class="text-white">--</strong></span>
+        </div>
+        <a href="https://www.twse.com.tw/zh/announcement/auction.html" target="_blank" rel="noopener"
+           class="hover:text-white underline decoration-slate-300/50">🔗 臺灣證券交易所競拍原網頁 ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 flex-1">
+    <div class="disclaimer mb-5" id="disclaimer-top"></div>
+
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+      <div class="bg-white rounded-2xl p-4 border border-slate-200/80 shadow-sm">
+        <div class="text-xs font-semibold text-slate-500">尚未結束競拍總數</div>
+        <div class="mt-1 flex items-baseline gap-1.5"><span id="stat-total" class="text-3xl font-extrabold text-slate-900">0</span><span class="text-xs text-slate-500">件</span></div>
+      </div>
+      <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+        <div class="text-xs font-semibold text-slate-500">🟢 投標進行中 / 即將開始</div>
+        <div class="mt-1 flex items-baseline gap-1.5"><span id="stat-bidding" class="text-3xl font-extrabold text-slate-900">0</span><span class="text-xs text-slate-500">件</span></div>
+      </div>
+      <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+        <div class="text-xs font-semibold text-slate-500">🟡 已截標・等待開標</div>
+        <div class="mt-1 flex items-baseline gap-1.5"><span id="stat-waiting" class="text-3xl font-extrabold text-slate-900">0</span><span class="text-xs text-slate-500">件</span></div>
+      </div>
+      <div class="bg-white rounded-2xl p-4 border border-slate-200 shadow-sm">
+        <div class="text-xs font-semibold text-slate-500">🔔 本次異動</div>
+        <div class="mt-1 flex items-baseline gap-2">
+          <span class="text-xl font-extrabold text-slate-900">新增 <span id="stat-new">0</span></span>
+          <span class="text-slate-300">|</span>
+          <span class="text-xl font-extrabold text-slate-700">狀態變動 <span id="stat-changed">0</span></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-2xl p-3.5 border border-slate-200/80 shadow-sm mb-6 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
+      <div class="flex flex-wrap items-center gap-1.5">
+        <button onclick="setFilter('all')" data-filter="all" class="filter-btn"></button>
+        <button onclick="setFilter('bidding')" data-filter="bidding" class="filter-btn"></button>
+        <button onclick="setFilter('waiting_open')" data-filter="waiting_open" class="filter-btn"></button>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <button onclick="toggleAllCards(true)" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition">➕ 全部展開</button>
+        <button onclick="toggleAllCards(false)" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition">➖ 全部收合</button>
+      </div>
+    </div>
+
+    <div id="cards-container" class="space-y-5">
+      <div class="bg-white rounded-2xl p-12 text-center border border-slate-200 text-sm text-slate-500">資料載入中…</div>
+    </div>
+
+    <div id="auction-results"></div>
+
+    <div class="disclaimer mt-6" id="disclaimer-bottom"></div>
+  </main>
+
+  <footer class="py-5 px-4 text-center text-xs text-slate-400 border-t border-slate-200/80 bg-white mt-10">
+    資料來源：臺灣證券交易所競價拍賣公告、櫃買中心興櫃行情、公開資訊觀測站、公開財務報告及公開新聞報導。數據以各主管機關與公司公告為準。
+  </footer>
+
+<script src="./auction_results.js"></script>
+<script>
+  const DISCLAIMER = '本服務僅為公開市場資訊之自動化彙整與歷史統計工具，內容不構成任何投資建議、買賣推介或獲利保證，投資人應獨立判斷並自負盈虧。';
+  const esc = v => String(v == null ? '' : v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const link = (url, label) => /^https?:\/\//.test(url || '') ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)} ↗</a>` : esc(label);
+  const fmt = (n, d = 0) => (typeof n === 'number' && isFinite(n)) ? n.toLocaleString('zh-TW', { minimumFractionDigits: d, maximumFractionDigits: d }) : '—';
+  const g = n => (typeof n === 'number' && isFinite(n)) ? String(+n.toFixed(2)) : '—';
+
+  function modulePeer(item) {
+    const pp = item.peer_pe || {};
+    const mops = item.mops || {};
+    const links = [
+      mops.mops_prospectus_url ? link(mops.mops_prospectus_url, '公開說明書') : '',
+      mops.mops_company_url ? link(mops.mops_company_url, '公開資訊觀測站') : '',
+      item.twse_url ? link(item.twse_url, '證交所競拍公告') : '',
+    ].filter(Boolean).join(' ｜ ');
+    const x = (v, d) => (typeof v === 'number' && v > 0) ? fmt(v, d) : '—';
+    let body;
+    if (pp.has_peers) {
+      body = `<div class="scroll"><table>
+          <tr><th class="num">同業家數</th><th class="num">平均本益比</th><th class="num">本益比第25百分位</th><th class="num">本益比中位數</th><th class="num">本益比第75百分位</th><th class="num">平均股價淨值比</th><th class="num">平均殖利率</th></tr>
+          <tr><td class="num">${esc(pp.peer_count)}</td><td class="num">${x(pp.avg_pe, 1)} 倍</td><td class="num">${x(pp.pe_p25, 1)} 倍</td><td class="num">${x(pp.median_pe, 1)} 倍</td><td class="num">${x(pp.pe_p75, 1)} 倍</td><td class="num">${x(pp.avg_pb, 2)} 倍</td><td class="num">${x(pp.avg_yield, 2)}%</td></tr>
+        </table></div>
+        <h4>比對同業（${esc(pp.peer_count)} 家）</h4>
+        <ul>${(pp.sampled_peers || []).map(n => `<li>${esc(n)}</li>`).join('')}</ul>
+        <div class="note">同業選取依據：${esc(pp.peer_basis || '—')}。數據日期：${esc(pp.data_date || '—')}。資料來源：${esc(pp.source || '')}。細分領域為程式依公開產業分類自動對應，可能與公司實際主要業務不完全一致。以上為本工具篩選之同業公開市場數據，並非承銷商選定之採樣同業；承銷價格之訂定依據請參閱公開說明書。</div>`;
+    } else {
+      body = `<div class="empty">本次未取得可比對之上市櫃同業數據。承銷價格之訂定依據請參閱公開說明書。</div>`;
+    }
+    return `<h3>① 證交所/櫃買同業本益比（本工具依產業別篩選）</h3>
+      <div style="font-size:13px;margin-bottom:6px;">主辦承銷商：${esc(item.underwriter || '—')}</div>
+      ${body}${links ? `<div class="links">${links}</div>` : ''}`;
+  }
+
+  function checklistTable(title, items) {
+    const rows = items.map(it => {
+      const mark = it.flagged === true ? '<td class="yes">☑ 符合</td>' : it.flagged === false ? '<td class="no">☐ 不符合</td>' : '<td class="na">— 無資料</td>';
+      return `<tr>${mark}<td>${esc(it.label)}</td><td>${esc(it.fact)}</td><td class="src" style="white-space:normal;color:#64748b;">${esc(it.source)}</td></tr>`;
+    }).join('');
+    const hit = items.filter(i => i.flagged === true).length;
+    return `<h4 style="font-size:13px;color:#334155;margin-top:12px;">${title}（符合 ${hit} / ${items.length} 項）</h4>
+      <div class="scroll"><table><tr><th style="width:88px;">比對結果</th><th style="width:30%;">檢查條件</th><th>事實數據</th><th style="width:20%;">資料來源</th></tr>${rows}</table></div>`;
+  }
+
+  function splitChecklist(item) {
+    const items = (item.fact_sheet || {}).risk_checklist || [];
+    return { pos: items.filter(i => i.kind === 'positive'), neg: items.filter(i => i.kind !== 'positive') };
+  }
+
+  function moduleChecklist(item) {
+    const { pos, neg } = splitChecklist(item);
+    return `<h3>② 客觀因子檢查表</h3>
+      ${pos.length ? checklistTable('正面因子', pos) : ''}
+      ${checklistTable('負面因子', neg)}
+      <div class="note">「符合／不符合」僅表示該項客觀數據是否達到表列條件，條件與門檻為本工具自訂之固定值；「正面／負面」僅為條件之分類，不含任何評價或操作意涵。</div>`;
+  }
+
+  let globalData = null;
+  let currentFilter = 'all';
+  const expandedCardIds = new Set();
+  const FILTER_LABELS = { all: '全部未結束競拍股票', bidding: '🟢 投標進行中 / 即將開始', waiting_open: '🟡 已截標・待開標' };
+
+  function setFilter(key) {
+    currentFilter = key;
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      const k = btn.getAttribute('data-filter');
+      btn.textContent = FILTER_LABELS[k];
+      btn.className = 'filter-btn px-3.5 py-2 rounded-xl text-xs font-bold transition ' + (k === key ? 'tab-active' : 'bg-slate-100 hover:bg-slate-200 text-slate-700');
+    });
+    renderCards();
+  }
+
+  function setCardState(cardId, expand) {
+    const detailEl = document.getElementById(`detail-${cardId}`);
+    if (!detailEl) return;
+    detailEl.classList.toggle('hidden', !expand);
+    if (expand) expandedCardIds.add(cardId); else expandedCardIds.delete(cardId);
+    const chevronEl = document.getElementById(`chevron-${cardId}`);
+    const textEl = document.getElementById(`toggle-text-${cardId}`);
+    if (chevronEl) chevronEl.style.transform = expand ? 'rotate(180deg)' : 'rotate(0deg)';
+    if (textEl) textEl.textContent = expand ? '收合詳細資訊' : '展開詳細資訊';
+  }
+  function toggleCardDetail(cardId) { setCardState(cardId, !expandedCardIds.has(cardId)); }
+  function toggleAllCards(expand) {
+    document.querySelectorAll('[data-card-id]').forEach(el => setCardState(el.getAttribute('data-card-id'), expand));
+  }
+
+  function metric(label, value, sub) {
+    return `<div class="bg-slate-50 px-3 py-2.5 rounded-xl border border-slate-200/80 min-w-0 overflow-hidden">
+      <div class="text-sm text-slate-500 font-semibold">${label}</div>
+      <div class="text-base font-extrabold text-slate-800 leading-snug mt-1 break-words">${value}</div>
+      ${sub ? `<div class="text-xs text-slate-500 mt-1 break-words">${sub}</div>` : ''}
+    </div>`;
+  }
+
+  function card(item) {
+    const all = (globalData && globalData.auctions) || [];
+    const seq = all.indexOf(item) + 1;
+    const cp = item.company_profile || {};
+    const fs = item.fact_sheet || {}, pm = fs.premium || {};
+    const checklist = fs.risk_checklist || [];
+    const cardId = `${item.security_code}_${item.bid_start_date}`.replace(/[^a-zA-Z0-9_]/g, '_');
+    const isExpanded = expandedCardIds.has(cardId);
+    let badgeClass = 'bg-indigo-50 text-indigo-700 border-indigo-200', badgeIcon = '●';
+    if (item.status_code === 'upcoming') { badgeClass = 'bg-white text-slate-700 border-slate-300'; badgeIcon = '○'; }
+    else if (item.status_code === 'waiting_open') { badgeClass = 'bg-slate-100 text-slate-600 border-slate-200'; badgeIcon = '◐'; }
+    const pill = 'inline-flex items-center px-2.5 py-0.5 rounded-full text-sm border';
+    const industry = cp.industry || cp.official_industry || '';
+    const hasEm = !!pm.emerging_avg_price;
+    const d = pm.discount_pct || 0;
+    const sc = splitChecklist(item);
+    const hits = list => list.filter(i => i.flagged === true).length;
+    const basics = [
+      ['市場別／發行性質', `${esc(item.market)}｜${esc(item.issue_type)}`],
+      ['產業別', esc(industry || '—')],
+      ['主要業務', esc(cp.business_scope || '—')],
+      ['投標期間', `${esc(item.bid_start_date)} ~ ${esc(item.bid_end_date)}`],
+      ['開標日／撥券日', `${esc(item.open_bid_date)}／${esc(item.listing_date)}`],
+      ['競拍數量／底價', `${esc(item.auction_quantity)} 張／${esc(item.min_price)} 元`],
+      ['主辦承銷商', esc(item.underwriter || '—')],
+    ];
+    const news = item.news || [];
+    return `<article data-card-id="${cardId}" class="bg-white rounded-2xl border border-slate-200/90 shadow-sm hover:shadow-md transition overflow-hidden">
+      <div onclick="toggleCardDetail('${cardId}')" class="p-5 cursor-pointer hover:bg-slate-50/80 transition select-none space-y-3.5">
+        <div class="flex items-start sm:items-center justify-between gap-3">
+          <div class="space-y-1.5 min-w-0">
+            <div class="flex flex-wrap items-center gap-2">
+              ${item.change_badge ? `<span class="${pill} font-extrabold bg-indigo-600 text-white border-indigo-600">${esc(item.change_badge)}</span>` : ''}
+              <span class="${pill} gap-1 font-bold ${badgeClass}">${badgeIcon} ${esc(item.status_label)}</span>
+              <span class="${pill} font-semibold bg-slate-100 text-slate-800 border-slate-200">${esc(item.issue_type)}</span>
+              ${industry ? `<span class="${pill} font-bold bg-slate-50 text-slate-800 border-slate-200">🏭 ${esc(industry)}</span>` : ''}
+              ${item.countdown_text ? `<span class="${pill} font-bold bg-rose-50 text-rose-600 border-rose-200">⏰ ${esc(item.countdown_text)}</span>` : ''}
+            </div>
+            <div class="flex flex-wrap items-baseline gap-2.5">
+              ${seq ? `<span class="inline-flex items-center px-2 py-0.5 rounded-md text-sm font-extrabold bg-indigo-700 text-white whitespace-nowrap">${seq} / ${all.length}</span>` : ''}
+              <h2 class="text-2xl font-extrabold text-slate-900">${esc(item.security_name)}</h2>
+              <span class="text-base font-bold text-slate-500">(${esc(item.security_code)})</span>
+              <span class="text-sm text-slate-400">｜ ${esc(item.market)} ・ 主辦：${esc(item.underwriter)}</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-300/80 text-sm font-bold transition shrink-0 whitespace-nowrap">
+            <span id="toggle-text-${cardId}">${isExpanded ? '收合詳細資訊' : '展開詳細資訊'}</span>
+            <span id="chevron-${cardId}" class="inline-block transition-transform duration-200" style="transform:${isExpanded ? 'rotate(180deg)' : 'rotate(0deg)'};">▼</span>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 pt-3 border-t border-slate-100">
+          ${metric('競拍投標日期', `${esc(item.bid_start_date)} ~ ${esc(String(item.bid_end_date || '').slice(5))}`, `開標日：${esc(item.open_bid_date)}`)}
+          ${metric('競拍底價', `${esc(item.min_price)} 元`, `撥券日：${esc(item.listing_date)}`)}
+          ${metric('競拍數量', `${esc(item.auction_quantity)} 張`, `每標單 ${esc(item.min_bid_quantity)} ~ ${esc(item.max_bid_quantity)} 張`)}
+          ${metric(`興櫃近 ${esc(pm.emerging_days || 5)} 日成交均價`, hasEm ? `${g(pm.emerging_avg_price)} 元` : '—', hasEm ? `${esc(pm.emerging_from)} ~ ${esc(pm.emerging_to)}` : '查無興櫃成交資料')}
+          ${metric('底價相對興櫃均價', hasEm ? `${d >= 0 ? '低' : '高'} ${fmt(Math.abs(d), 1)}%` : '—', '底價與興櫃均價之差距')}
+          ${metric('檢查表符合項數', checklist.length ? `正面 ${hits(sc.pos)}・負面 ${hits(sc.neg)}` : '—', `正面共 ${sc.pos.length} 項、負面共 ${sc.neg.length} 項`)}
+        </div>
+      </div>
+      <div id="detail-${cardId}" class="detail ${isExpanded ? '' : 'hidden'} border-t border-slate-200 p-5">
+        <h3>基本資料</h3>
+        <div class="scroll"><table>${basics.map(b => `<tr><th style="width:28%;">${b[0]}</th><td>${b[1]}</td></tr>`).join('')}</table></div>
+        ${modulePeer(item)}${moduleChecklist(item)}
+        ${news.length ? `<h3>相關公開報導</h3><ul>${news.map(n => `<li>${link(n.url, n.title)} <span class="src" style="color:#94a3b8;">${esc(n.source)}｜${esc(n.published_at)}</span></li>`).join('')}</ul>` : ''}
+      </div>
+    </article>`;
+  }
+
+  function renderCards() {
+    const container = document.getElementById('cards-container');
+    if (!globalData) return;
+    const list = (globalData.auctions || []).filter(item => {
+      if (currentFilter === 'bidding') return item.status_code === 'bidding' || item.status_code === 'upcoming';
+      if (currentFilter === 'waiting_open') return item.status_code === 'waiting_open';
+      return true;
+    });
+    container.innerHTML = list.length ? list.map(card).join('')
+      : '<div class="bg-white rounded-2xl p-12 text-center border border-slate-200 text-sm text-slate-500">目前篩選條件下沒有尚未結束的股票競拍案。</div>';
+  }
+
+  async function load() {
+    document.getElementById('disclaimer-top').textContent = DISCLAIMER;
+    document.getElementById('disclaimer-bottom').textContent = DISCLAIMER;
+    try {
+      const res = await fetch('./data.json?t=' + Date.now(), { cache: 'no-store' });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      const data = await res.json();
+      if (data.edition !== 'subscriber') { location.replace('./personal.html'); return; }
+      globalData = data;
+      const stats = data.stats || {}, changes = data.changes || {};
+      const set = (id, v) => { document.getElementById(id).textContent = v; };
+      set('updated-at', data.updated_at || '--');
+      set('reference-date', data.reference_date || '--');
+      set('stat-total', stats.total_active ?? 0);
+      set('stat-bidding', (stats.bidding_count ?? 0) + (stats.upcoming_count ?? 0));
+      set('stat-waiting', stats.waiting_open_count ?? 0);
+      set('stat-new', (changes.new_items || []).length);
+      set('stat-changed', (changes.status_changed_items || []).length);
+      setFilter('all');
+    } catch (e) {
+      document.getElementById('cards-container').innerHTML = '<div class="bg-white rounded-2xl p-12 text-center border border-slate-200 text-sm text-slate-500">資料讀取失敗，請稍後重新整理。</div>';
+    }
+  }
+  setFilter('all');
+  load().then(() => {
+    if (globalData) initAuctionResults(document.getElementById('auction-results'), {
+      title: '歷年競拍結果明細',
+      diffLabel: '撥券日收盤相對最低得標價（含費）',
+      note: '以上為已發生之歷史數據，不代表任何競拍案之未來結果。',
+    });
+  });
+</script>
+</body>
+</html>
