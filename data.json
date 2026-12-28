@@ -1,6 +1,6 @@
 {
   "edition": "subscriber",
-  "updated_at": "2026-12-28 09:06:33 (TST)",
+  "updated_at": "2026-12-28 11:12:36 (TST)",
   "reference_date": "2026/12/28",
   "source_url": "https://www.twse.com.tw/zh/announcement/auction.html",
   "stats": {
@@ -179,11 +179,37 @@
             "count": 70
           },
           "same_industry": {
-            "lowest_win_to_floor": null,
-            "avg_win_to_floor": null,
-            "count": 0,
+            "lowest_win_to_floor": {
+              "n": 9,
+              "mean": 1.82,
+              "min": 1.0,
+              "p25": 1.33,
+              "median": 1.66,
+              "p75": 2.15,
+              "max": 3.22
+            },
+            "avg_win_to_floor": {
+              "n": 9,
+              "mean": 1.96,
+              "min": 1.09,
+              "p25": 1.47,
+              "median": 1.75,
+              "p75": 2.24,
+              "max": 3.63
+            },
+            "count": 9,
             "industry": "半導體業",
-            "names": []
+            "names": [
+              "登豐",
+              "英柏得",
+              "漢測",
+              "耀穎",
+              "頌勝科技",
+              "創新服務",
+              "倍利科",
+              "雅特力-KY",
+              "億而得"
+            ]
           },
           "source": "臺灣證券交易所競價拍賣公告之開標結果"
         },
@@ -270,24 +296,24 @@
         "has_peers": true,
         "source": "臺灣證券交易所、櫃買中心公開之個股本益比、股價淨值比及殖利率",
         "data_date": "115/12/24",
-        "avg_pe": 24.4,
-        "median_pe": 16.8,
-        "pe_p25": 13.4,
-        "pe_p75": 29.6,
-        "avg_pb": 1.71,
-        "avg_yield": 2.52,
+        "avg_pe": 20.7,
+        "median_pe": 18.4,
+        "pe_p25": 15.2,
+        "pe_p75": 26.4,
+        "avg_pb": 3.07,
+        "avg_yield": 3.02,
         "peer_count": 8,
         "sampled_peers": [
-          "南染(1410) PE 53.8x / PB 1.20x",
-          "福懋(1434) PE 17.5x / PB 0.39x",
-          "華泰(2329) PE 12.9x / PB 1.07x",
-          "旺宏(2337) PE 5.8x / PB 1.61x",
-          "菱生(2369) PE 53.9x / PB 1.50x",
-          "超豐(2441) PE 13.5x / PB 1.85x",
-          "京元電子(2449) PE 21.5x / PB 3.16x",
-          "欣銓(3264) PE 16.1x / PB 2.92x"
+          "捷創科技(7810) PE 14.3x / PB 3.21x",
+          "竑騰(7751) PE 25.6x / PB 7.42x",
+          "逸昌(3567) PE 17.1x / PB 1.27x",
+          "微矽電子-創(8162) PE 28.7x / PB 1.86x",
+          "久元(6261) PE 11.3x / PB 1.00x",
+          "台星科(3265) PE 15.5x / PB 2.30x",
+          "聯鈞(3450) PE 33.7x / PB 5.99x",
+          "同欣電(6271) PE 19.8x / PB 1.52x"
         ],
-        "peer_basis": "細分領域「半導體 > IC封裝測試」之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）；同官方產業別的同業不足，已納入同細分領域的其他產業別公司"
+        "peer_basis": "官方產業別「半導體業」＋細分領域「半導體 > IC封裝測試」之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）"
       },
       "news_filtered_count": 0
     },
@@ -458,11 +484,39 @@
             "count": 70
           },
           "same_industry": {
-            "lowest_win_to_floor": null,
-            "avg_win_to_floor": null,
-            "count": 0,
+            "lowest_win_to_floor": {
+              "n": 11,
+              "mean": 1.35,
+              "min": 1.0,
+              "p25": 1.03,
+              "median": 1.07,
+              "p75": 1.35,
+              "max": 3.08
+            },
+            "avg_win_to_floor": {
+              "n": 11,
+              "mean": 1.47,
+              "min": 1.05,
+              "p25": 1.13,
+              "median": 1.17,
+              "p75": 1.49,
+              "max": 3.19
+            },
+            "count": 11,
             "industry": "生技醫療業",
-            "names": []
+            "names": [
+              "科明",
+              "吉晟生",
+              "泰合",
+              "海昌生技",
+              "和迅",
+              "圓祥生技",
+              "雲象科技",
+              "基米",
+              "永笙-KY",
+              "泰宗",
+              "心誠鎂"
+            ]
           },
           "source": "臺灣證券交易所競價拍賣公告之開標結果"
         },
@@ -557,11 +611,11 @@
         "avg_yield": 1.66,
         "peer_count": 3,
         "sampled_peers": [
-          "訊聯(1784) PE 48.2x / PB 2.19x",
           "長聖(6712) PE 32.4x / PB 5.16x",
+          "訊聯(1784) PE 48.2x / PB 2.19x",
           "和迅(6986) PE 11.8x / PB 1.52x"
         ],
-        "peer_basis": "細分領域「再生醫療 > 幹細胞開發」之上市櫃公司，共 3 家（排除虧損或本益比逾 100 倍者）；同官方產業別的同業不足，已納入同細分領域的其他產業別公司"
+        "peer_basis": "官方產業別「生技醫療業」＋細分領域「再生醫療 > 幹細胞開發」之上市櫃公司，共 3 家（排除虧損或本益比逾 100 倍者）"
       },
       "news_filtered_count": 0
     },
@@ -626,32 +680,32 @@
       },
       "news": [
         {
-          "title": "開南大學攜手超秦集團打造產學平台 培育餐飲物流跨域人才",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE94X185cV95bDhNczJobG91VWktb0pDRG1tdmg3SUt2REcwdHVwTXVMUkpEUmVLOUlheDNnWDdQVXVhZEZER0VUZndFSnA?oc=5",
-          "source": "桃園電子報",
-          "published_at": "2026/12/23 13:39",
-          "sort_time": "2026-12-23T13:39:26+08:00"
+          "title": "缺工反而賺錢！超秦AI加工雙引擎升毛利明年元月8日上市",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OdXl4MEd6LVQwZGFtRnBwRS03ZWxULWtSOE9QLVNTOVZJaXVkTG0wbEpqc0dSZmpuZ3R5V19TNGlqQ3NibExLcEhBd0Qta1BkVWRIZTJkN2lONkxWbW5kRlJyQzZUdw?oc=5",
+          "source": "鏡週刊Mirror Media",
+          "published_at": "2026/12/28 10:35",
+          "sort_time": "2026-12-28T10:35:00+08:00"
         },
         {
-          "title": "超秦啟動上市競拍明年1月掛牌- 日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TZTVSdTRNaDZyYVVCNDZBY3pzU3g3Mks3YS1ObWdLMU0yZ3JMVXVPTnJkZmdDc0tyRWVDZ1E4X0JoSTNjVTBmbHp3RlY3VlhiQ3RiVndBVVJlSC1tdUpv?oc=5",
-          "source": "工商時報",
-          "published_at": "2026/12/23 03:00",
-          "sort_time": "2026-12-23T03:00:00+08:00"
+          "title": "6615 慧智- 超秦新股12月28日起開放申購預計明年1月8日掛牌上市- 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kRWViV2N2VXdOSEFVRVlzeVhjR0trRWxSaHozZ0RoSHVFTDE1NDlfTWFaYUVEd0gzVnhKMTIweUN5VmFUVzN1Q0JGZUF3QlNxSmpVcHZNY1Y?oc=5",
+          "source": "CMoney",
+          "published_at": "2026/12/28 10:28",
+          "sort_time": "2026-12-28T10:28:42+08:00"
         },
         {
-          "title": "肉雞大廠超秦拚2027年元月掛牌 一條龍整合發威擴大獲利",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HbGVQb2RPR000dE4yYTlJN21CRzhZZW1wWUtIZ2NOanZ1XzNiTEJSQTZxT1lsbXVQSGZBelh5U01rS0dQOU5ERnJKUjRPNU1GTGlXRXZCLWg3UdIBX0FVX3lxTFBQYk9sdE1HRGNUOGRkMWRwUXpzVmNaaVNPaFRxMzNIeEs2M0lQaXJXTVFybjhLdDF4TEVtUmRyY3hmNGlmbFJKZ251NDh1X1hIZzNsTTBrMWszQlhaakxZ?oc=5",
-          "source": "經濟日報",
-          "published_at": "2026/12/14 16:00",
-          "sort_time": "2026-12-14T16:00:00+08:00"
+          "title": "超秦新股12月28日起開放申購 預計明年1月8日掛牌上市",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82Mk42STVnSW01V2wyMmNOQ1ljUC1qWi1OajJqcFBISTk3ckJjNUU3YzB6N0VhZUJPakFRVVhkV3BrcjAzbGZJWjVPNnAyWm5I0gFWQVVfeXFMTUZmakdhbHVjdVdJRU1KdWdjdXVDZk8yT1MtUndXLTlpN005Q2pOYm1mS0FERnUyR3QxdXR4MURfUi1zYTNNT2dlc212WGpxU0huaDdDYWc?oc=5",
+          "source": "UDN",
+          "published_at": "2026/12/28 10:19",
+          "sort_time": "2026-12-28T10:19:42+08:00"
         },
         {
-          "title": "從電宰到連鎖餐飲「超秦」打造肉雞帝國",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWMFZVMVJnLTROdE1DMk1jRTlNNi1ZUWFCX1Nnc2VGRmROMkZiRmh4bVVlX2xqWVgzb3Z2NWRNNjBSTUFqb29GQmp4NzJFNm5xcmtvbFZB?oc=5",
-          "source": "農傳媒",
-          "published_at": "2026/05/15 11:23",
-          "sort_time": "2026-05-15T11:23:27+08:00"
+          "title": "超秦擬明年 1/8上市IPO 新股今起接受公開申購",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wVGM5ajBtanFTTkFDaHBEZ1YzeWoxWk5WMndpYVJ0Y1lSZWJIQ1pPRDRsM29Pbm9DZDBvbGYzZ1BUenFZdkNnNlp3Xzl3cGM?oc=5",
+          "source": "鉅亨網",
+          "published_at": "2026/12/28 09:46",
+          "sort_time": "2026-12-28T09:46:27+08:00"
         }
       ],
       "fact_sheet": {
@@ -816,22 +870,22 @@
         "has_peers": true,
         "source": "臺灣證券交易所、櫃買中心公開之個股本益比、股價淨值比及殖利率",
         "data_date": "115/12/24",
-        "avg_pe": 17.4,
+        "avg_pe": 18.6,
         "median_pe": 13.6,
-        "pe_p25": 12.8,
-        "pe_p75": 17.0,
-        "avg_pb": 2.27,
-        "avg_yield": 5.76,
+        "pe_p25": 12.1,
+        "pe_p75": 20.6,
+        "avg_pb": 1.86,
+        "avg_yield": 5.01,
         "peer_count": 8,
         "sampled_peers": [
-          "大成(1210) PE 12.4x / PB 1.63x",
-          "卜蜂(1215) PE 13.6x / PB 2.71x",
-          "統一(1216) PE 18.2x / PB 3.03x",
+          "茂生農經(1240) PE 11.3x / PB 1.60x",
+          "惠光(6508) PE 27.8x / PB 0.89x",
           "裕國(8905) PE 41.0x / PB 1.59x",
-          "大統益(1232) PE 16.6x / PB 4.60x",
+          "卜蜂(1215) PE 13.6x / PB 2.71x",
+          "大成(1210) PE 12.4x / PB 1.63x",
+          "統一(1216) PE 18.2x / PB 3.03x",
           "漢田生技(1294) PE 13.7x / PB 2.26x",
-          "綠茵(6846) PE 10.5x / PB 1.19x",
-          "聯華(1229) PE 13.0x / PB 1.15x"
+          "綠茵(6846) PE 10.5x / PB 1.19x"
         ],
         "peer_basis": "細分領域「食品 > 原物料、食品 > 加工食品、食品 > 冷凍、罐頭、脫水、醃漬食品 等 4 個細分領域」之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）；同官方產業別的同業不足，已納入同細分領域的其他產業別公司"
       },
