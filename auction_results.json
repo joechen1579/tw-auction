@@ -1,11 +1,36 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "years": [
   "2026",
   "2025",
   "2024"
  ],
  "records": [
+  {
+   "key": "8345_2026-12-29",
+   "code": "8345",
+   "name": "超秦",
+   "market": "集中交易市場",
+   "underwriter": "國泰",
+   "bid_start": "2026-12-22",
+   "bid_end": "2026-12-24",
+   "open_date": "2026-12-29",
+   "listing_date": "2027-01-08",
+   "floor_price": 23.48,
+   "auction_lots": 4094.0,
+   "qualified_lots": 13193.0,
+   "lowest_win": 27.01,
+   "highest_win": 35.0,
+   "avg_win": 28.36,
+   "award_fee_pct": 5.0,
+   "processing_fee": 400.0,
+   "listing_close": null,
+   "listing_close_date": null,
+   "bid_multiple": 3.22,
+   "cost_per_lot": null,
+   "diff_per_lot": null,
+   "diff_pct": null
+  },
   {
    "key": "7883_2026-12-23",
    "code": "7883",

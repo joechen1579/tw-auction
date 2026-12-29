@@ -6,13 +6,35 @@
   const num = (n, d) => (typeof n === 'number' && isFinite(n)) ? n.toLocaleString('zh-TW', { minimumFractionDigits: 0, maximumFractionDigits: d == null ? 2 : d }) : '—';
   const signed = n => (n > 0 ? '+' : n < 0 ? '−' : '') + Math.abs(n).toLocaleString('zh-TW');
 
-  const SORTS = {
-    open_desc: ['最新開標', (a, b) => b.open_date.localeCompare(a.open_date)],
-    open_asc: ['最早開標', (a, b) => a.open_date.localeCompare(b.open_date)],
-    diff_desc: ['價差由高到低', (a, b) => (b.diff_pct ?? -Infinity) - (a.diff_pct ?? -Infinity)],
-    diff_asc: ['價差由低到高', (a, b) => (a.diff_pct ?? Infinity) - (b.diff_pct ?? Infinity)],
-    multiple_desc: ['投標倍數由高到低', (a, b) => (b.bid_multiple ?? -1) - (a.bid_multiple ?? -1)],
+  // 下拉選單的常用排序（值＝「欄位:方向」）；表頭可點選任一欄位排序
+  const PRESETS = {
+    'open_date:desc': '最新開標',
+    'open_date:asc': '最早開標',
+    'diff_pct:desc': '價差由高到低',
+    'diff_pct:asc': '價差由低到高',
+    'bid_multiple:desc': '投標倍數由高到低',
   };
+  // 表頭欄位：寬度需與資料列的 md:col-span 一致（合計 12）
+  const COLUMNS = [
+    { key: 'open_date', label: '股票／開標日', span: 'col-span-3', left: true },
+    { key: 'floor_price', label: '投標底價', span: 'col-span-1' },
+    { key: 'lowest_win', label: '最低得標價', span: 'col-span-2' },
+    { key: 'avg_win', label: '得標均價', span: 'col-span-1' },
+    { key: 'bid_multiple', label: '投標倍數', span: 'col-span-1' },
+    { key: 'listing_close', label: '撥券日收盤', span: 'col-span-1' },
+    { key: 'diff_pct', label: null, span: 'col-span-3' },
+  ];
+  // 沒有數值的資料（例如尚未撥券）不論升冪或降冪都排在最後；同值時以最新開標在前
+  function compare(key, dir) {
+    const sign = dir === 'asc' ? 1 : -1;
+    const missing = v => v == null || (typeof v === 'number' && !isFinite(v));
+    return (a, b) => {
+      const x = a[key], y = b[key];
+      if (missing(x) || missing(y)) return missing(x) === missing(y) ? 0 : (missing(x) ? 1 : -1);
+      const c = typeof x === 'number' ? x - y : String(x).localeCompare(String(y));
+      return c !== 0 ? c * sign : String(b.open_date).localeCompare(String(a.open_date));
+    };
+  }
 
   window.initAuctionResults = async function (root, opts) {
     if (!root) return;
@@ -29,7 +51,7 @@
     const records = data.records || [];
     const years = data.years || [];
     if (!records.length || !years.length) { root.innerHTML = ''; return; }
-    const state = { year: years[0], q: '', sort: 'open_desc', size: 10 };
+    const state = { year: years[0], q: '', sortKey: 'open_date', sortDir: 'desc', size: 10 };
 
     root.innerHTML = `
       <section class="bg-white rounded-2xl border border-slate-200/90 shadow-sm mt-8 p-5">
@@ -43,7 +65,8 @@
             <input data-ar="q" type="search" placeholder="股號、股名或主辦券商"
               class="px-3 py-2 rounded-xl border border-slate-300 text-sm w-48 focus:outline-none focus:border-indigo-500">
             <select data-ar="sort" class="px-2.5 py-2 rounded-xl border border-slate-300 text-sm bg-white">
-              ${Object.keys(SORTS).map(k => `<option value="${k}">${SORTS[k][0]}</option>`).join('')}
+              ${Object.keys(PRESETS).map(k => `<option value="${k}">${PRESETS[k]}</option>`).join('')}
+              <option value="" hidden>依表頭欄位排序</option>
             </select>
             <label class="flex items-center gap-1.5 text-xs text-slate-500">顯示
               <select data-ar="size" class="px-2.5 py-2 rounded-xl border border-slate-300 text-sm bg-white text-slate-800">
@@ -52,7 +75,8 @@
             </label>
           </div>
         </div>
-        <div class="mt-4 border-t border-slate-200" data-ar="rows"></div>
+        <div class="mt-4 hidden md:grid grid-cols-12 gap-x-4 items-end px-1 pb-2" data-ar="head"></div>
+        <div class="border-t border-slate-200" data-ar="rows"></div>
         <div class="text-center mt-3" data-ar="more"></div>
         <div class="text-xs text-slate-500 mt-3 leading-relaxed">
           「${esc(o.diffLabel)}」＝以最低得標價取得 1 張之成本（最低得標價 × 1,000 股，加計得標手續費與投標處理費），與撥券日收盤價 × 1,000 股之差額及其占成本之百分比；未計賣出時的證券交易稅與券商手續費。投標倍數＝合格投標數量 ÷ 競拍數量。不含可轉換公司債及已取消之競拍案。
@@ -61,9 +85,10 @@
       </section>`;
 
     const $ = k => root.querySelector(`[data-ar="${k}"]`);
-    const cell = (value, label, extra) => `<div class="text-right min-w-0">
+    const cell = (value, label, extra, sub) => `<div class="text-right min-w-0">
         <div class="text-base font-bold text-slate-900 tabular-nums ${extra || ''}">${value}</div>
-        <div class="text-xs text-slate-500 mt-0.5">${label}</div></div>`;
+        <div class="text-xs text-slate-500 mt-0.5 md:hidden">${label}</div>
+        ${sub ? `<div class="text-xs text-slate-500 mt-0.5">${sub}</div>` : ''}</div>`;
 
     function row(r) {
       let diff;
@@ -72,20 +97,21 @@
         const color = r.diff_per_lot > 0 ? 'text-rose-600' : r.diff_per_lot < 0 ? 'text-emerald-700' : '';
         diff = cell(`${signed(r.diff_per_lot)} 元<span class="text-sm font-semibold ml-1.5">(${r.diff_pct > 0 ? '+' : r.diff_pct < 0 ? '−' : ''}${Math.abs(r.diff_pct).toFixed(1)}%)</span>`, esc(o.diffLabel), color);
       } else {
-        diff = cell('—', '尚未撥券');
+        diff = cell('—', esc(o.diffLabel), '', '尚未撥券');
       }
-      const closeNote = r.listing_close && r.listing_close_date && r.listing_close_date !== r.listing_date ? `（${esc(r.listing_close_date.slice(5))}）` : '';
+      const closeNote = r.listing_close && r.listing_close_date && r.listing_close_date !== r.listing_date ? `${esc(r.listing_close_date.slice(5))} 收盤` : '';
       return `<div class="grid grid-cols-2 md:grid-cols-12 gap-x-4 gap-y-3 items-center py-3.5 px-1 border-b border-slate-200 hover:bg-slate-50">
           <div class="col-span-2 md:col-span-3 min-w-0">
             <div class="text-base font-extrabold text-slate-900">${esc(r.code)} ${esc(r.name)}</div>
             <div class="text-xs text-slate-500 mt-0.5">投標 ${esc(r.bid_start)} ~ ${esc(String(r.bid_end || '').slice(5))}</div>
             <div class="text-xs text-slate-500">開標 ${esc(r.open_date)}</div>
           </div>
+          <div class="md:col-span-1">${cell(num(r.floor_price), '投標底價')}</div>
           <div class="md:col-span-2">${cell(num(r.lowest_win), '最低得標價')}</div>
-          <div class="md:col-span-2">${cell(num(r.avg_win), '得標均價')}</div>
+          <div class="md:col-span-1">${cell(num(r.avg_win), '得標均價')}</div>
           <div class="md:col-span-1">${cell(num(r.bid_multiple), '投標倍數')}</div>
-          <div class="md:col-span-1">${cell(num(r.listing_close), '撥券日收盤' + closeNote)}</div>
-          <div class="col-span-2 md:col-span-3">${diff}</div>
+          <div class="md:col-span-1">${cell(num(r.listing_close), '撥券日收盤', '', closeNote)}</div>
+          <div class="md:col-span-3">${diff}</div>
         </div>`;
     }
 
@@ -95,7 +121,17 @@
       const list = records
         .filter(r => String(r.open_date).startsWith(state.year))
         .filter(r => !kw || `${r.code} ${r.name} ${r.underwriter || ''}`.toLowerCase().includes(kw))
-        .sort(SORTS[state.sort][1]);
+        .sort(compare(state.sortKey, state.sortDir));
+      $('head').innerHTML = COLUMNS.map(c => {
+        const active = c.key === state.sortKey;
+        const arrow = active ? (state.sortDir === 'asc' ? '▲' : '▼') : '';
+        const label = esc(c.label || o.diffLabel);
+        return `<button type="button" data-sort="${c.key}" title="點選依「${label}」排序，再點一次切換升冪／降冪"
+            aria-label="依${label}排序${active ? (state.sortDir === 'asc' ? '（目前由小到大）' : '（目前由大到小）') : ''}"
+            class="${c.span} ${c.left ? 'text-left' : 'text-right'} min-w-0 text-xs font-bold leading-snug transition ${active ? 'text-indigo-700' : 'text-slate-500 hover:text-slate-900'}">${label}${arrow ? `<span class="ml-1">${arrow}</span>` : ''}</button>`;
+      }).join('');
+      const preset = `${state.sortKey}:${state.sortDir}`;
+      $('sort').value = PRESETS[preset] ? preset : '';
       const shown = state.size > 0 ? list.slice(0, state.size) : list;
       $('count').textContent = `${state.year} 年明細・共 ${list.length} 件，顯示 ${shown.length} 件（依開標日歸屬年度）`;
       $('more').innerHTML = shown.length < list.length
@@ -112,7 +148,18 @@
     $('more').addEventListener('click', e => {
       if (e.target && e.target.getAttribute('data-more')) { state.size = 0; $('size').value = '0'; render(); }
     });
-    $('sort').addEventListener('change', e => { state.sort = e.target.value; render(); });
+    $('sort').addEventListener('change', e => {
+      const [key, dir] = String(e.target.value).split(':');
+      if (key && dir) { state.sortKey = key; state.sortDir = dir; render(); }
+    });
+    $('head').addEventListener('click', e => {
+      const btn = e.target && e.target.closest ? e.target.closest('[data-sort]') : null;
+      if (!btn) return;
+      const key = btn.getAttribute('data-sort');
+      if (key === state.sortKey) state.sortDir = state.sortDir === 'asc' ? 'desc' : 'asc';
+      else { state.sortKey = key; state.sortDir = 'desc'; }  // 新欄位先由大到小（開標日＝最新在前）
+      render();
+    });
     render();
   };
 })();
