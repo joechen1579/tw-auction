@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "years": [
   "2026",
   "2025",
@@ -74,12 +74,12 @@
    "avg_win": 45.15,
    "award_fee_pct": 5.0,
    "processing_fee": 400.0,
-   "listing_close": null,
-   "listing_close_date": null,
+   "listing_close": 50.9,
+   "listing_close_date": "2026-12-29",
    "bid_multiple": 4.14,
-   "cost_per_lot": null,
-   "diff_per_lot": null,
-   "diff_pct": null
+   "cost_per_lot": 43681,
+   "diff_per_lot": 7219,
+   "diff_pct": 16.5
   },
   {
    "key": "7762_2026-12-17",
@@ -99,12 +99,12 @@
    "avg_win": 36.38,
    "award_fee_pct": 5.0,
    "processing_fee": 400.0,
-   "listing_close": null,
-   "listing_close_date": null,
+   "listing_close": 37.15,
+   "listing_close_date": "2026-12-29",
    "bid_multiple": 3.88,
-   "cost_per_lot": null,
-   "diff_per_lot": null,
-   "diff_pct": null
+   "cost_per_lot": 36100,
+   "diff_per_lot": 1050,
+   "diff_pct": 2.9
   },
   {
    "key": "6599_2026-12-17",
@@ -124,12 +124,12 @@
    "avg_win": 21.29,
    "award_fee_pct": 5.0,
    "processing_fee": 400.0,
-   "listing_close": null,
-   "listing_close_date": null,
+   "listing_close": 21.6,
+   "listing_close_date": "2026-12-29",
    "bid_multiple": 2.08,
-   "cost_per_lot": null,
-   "diff_per_lot": null,
-   "diff_pct": null
+   "cost_per_lot": 22345,
+   "diff_per_lot": -745,
+   "diff_pct": -3.3
   },
   {
    "key": "7874_2026-12-11",

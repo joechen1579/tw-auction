@@ -1,14 +1,14 @@
 {
   "edition": "subscriber",
-  "updated_at": "2026-12-29 11:42:55 (TST)",
-  "reference_date": "2026/12/29",
+  "updated_at": "2026-12-30 09:52:53 (TST)",
+  "reference_date": "2026/12/30",
   "source_url": "https://www.twse.com.tw/zh/announcement/auction.html",
   "stats": {
-    "total_active": 3,
-    "bidding_count": 2,
+    "total_active": 2,
+    "bidding_count": 0,
     "upcoming_count": 0,
-    "waiting_open_count": 1,
-    "ipo_stock_count": 3,
+    "waiting_open_count": 2,
+    "ipo_stock_count": 2,
     "cb_count": 0
   },
   "auctions": [
@@ -34,21 +34,21 @@
       "underwriter": "元大",
       "award_fee_rate": "5",
       "total_award_amount": "0",
-      "status_code": "bidding",
-      "status_label": "投標進行中",
-      "days_left": 0,
-      "countdown_text": "今日截止投標！",
+      "status_code": "waiting_open",
+      "status_label": "已截標・待開標",
+      "days_left": 1,
+      "countdown_text": "距離開標還有 1 天",
       "estimated_min_bid_value": 306670,
       "estimated_min_margin": 153735,
       "twse_url": "https://www.twse.com.tw/zh/announcement/auction.html",
       "company_profile": {
         "base_code": "7669",
         "base_name": "碩正",
-        "official_industry": "",
-        "industry": "IC封裝測試",
-        "business_scope": "離型膜95.71%、研磨膠帶4.29% (2025年)",
+        "official_industry": "半導體業",
+        "industry": "半導體業（IC封裝測試）",
+        "business_scope": "離型膜、研磨膠帶、其他",
         "revenue_mix": "離型膜95.71%、研磨膠帶4.29% (2025年)",
-        "capital_text": "",
+        "capital_text": "2.20 億元",
         "chairman": "楊允斌",
         "founded_date": "96/05/07",
         "website": "https://sites.google.com/view/suregiant",
@@ -74,7 +74,7 @@
       "news": [
         {
           "title": "營收3年翻逾4倍 碩正EPS提前超車去年！",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFByUXZfdjJpc1QtU1BzaHNTUHdRUTF4ekZkTTU1bmRBZHJHaF9iX2lsb1o3OVd3YUJsUXdVY0doQy00WC1MZ2N0Y01VSVUybV92NlhMX09jRzJnMjZGbUE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wbVA1b1cteVNuN0x3M3NISlBvM2tXT3M5SUtXdWdzTGVGTlZCY1YxSkZ3OEFoM2xrYVlObzRGSEpOblpHTGZ6ZWVFa21iT0tJMEV6TjFaRDVxVVM5?oc=5",
           "source": "鏡週刊Mirror Media",
           "published_at": "2026/12/28 02:12",
           "sort_time": "2026-12-28T02:12:00+08:00"
@@ -94,18 +94,18 @@
           "sort_time": "2026-12-23T18:47:12+08:00"
         },
         {
-          "title": "碩正擬明年1/12上櫃　競拍底價每股306.67元",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tTVJsSzZvSXJ1X1RhYVd5NGhIU2FtMzhVVnJUUGcwWTItcFBPbWVvb0xvcEN1d3I2WHhDYTNmSThaeXk4ODhid0xXcXFVaWxGUVg2WENTeGxqUdIBX0FVX3lxTE1RN2tMWjd4d1Q3REV5VzFDNGNGZlQyUzVJNERGSmZpS2ZkOVp6cUd3amZQNVhLLVo2Ym9TcldLcDM4X3lOMHRvWlhpR2tKWEJmdlUzWTQ3Sm51TnlCLVBB?oc=5",
-          "source": "經濟日報",
-          "published_at": "2026/12/22 20:21",
-          "sort_time": "2026-12-22T20:21:37+08:00"
-        },
-        {
           "title": "先進封裝材料廠碩正1/12上櫃，暫定承銷價368元 - 頭條新聞 - 新聞",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa2U5ZzJwV1dDTWZYbFV0dm92QlRjZ3lHRUl1Rm1Xblg3OG1WWElvdjlMUjdsMTQ0UVFqRWJuYnl5bFJyWkNfVXNNbWIyU04yQmpCeS1QVUU0Y2pNLVBaRldPQi15ZEhjbGNZV0taN3dSSjNpb0NCTW5iWnd0ajlaZWFydGRhbkhzSWVzUHJlcnFZQQ?oc=5",
           "source": "MoneyDJ理財網",
           "published_at": "2026/12/22 15:20",
           "sort_time": "2026-12-22T15:20:00+08:00"
+        },
+        {
+          "title": "碩正前三季累計營收年增+78%",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82UE53b0g3cnVObDRQeW5UNGcyeUNjRjFiQTVBQ1F0Vl9pTEpQT3hBZ3dKb2VJVjM5bjFsVUFVeUlhNENfNE8yN1UxRXBkc3NYWnRsS1EwbnE1Q2fSAWBBVV95cUxQR0NERzBtMk9RZUs2RU5feFI5VzJ2UTlaWTNlcFlmRXFIMHhDZlpPZ0FVN3NRYlRGV0k2V3pjLVpQUW1BbHp1aWxWWUc1XzJoRmJ5Z3gwYWpPNjYwX21mZEQ?oc=5",
+          "source": "經濟日報",
+          "published_at": "2026/10/06 15:00",
+          "sort_time": "2026-10-06T15:00:00+08:00"
         }
       ],
       "fact_sheet": {
@@ -198,7 +198,7 @@
               "max": 3.63
             },
             "count": 9,
-            "industry": "IC封裝測試",
+            "industry": "半導體業",
             "names": [
               "登豐",
               "英柏得",
@@ -295,27 +295,28 @@
       "peer_pe": {
         "has_peers": true,
         "source": "臺灣證券交易所、櫃買中心公開之個股本益比、股價淨值比及殖利率",
-        "data_date": "115/12/28",
-        "avg_pe": 22.4,
-        "median_pe": 16.4,
-        "pe_p25": 12.4,
-        "pe_p75": 29.6,
-        "avg_pb": 2.13,
-        "avg_yield": 2.83,
+        "data_date": "115/12/29",
+        "avg_pe": 21.5,
+        "median_pe": 18.9,
+        "pe_p25": 15.0,
+        "pe_p75": 27.3,
+        "avg_pb": 3.2,
+        "avg_yield": 2.98,
         "peer_count": 8,
         "sampled_peers": [
-          "微矽電子-創(8162) PE 28.3x / PB 1.83x",
-          "聯鈞(3450) PE 33.7x / PB 5.99x",
-          "同欣電(6271) PE 19.2x / PB 1.47x",
-          "菱生(2369) PE 52.7x / PB 1.47x",
-          "福懋科(8131) PE 10.8x / PB 1.13x",
-          "矽格(6257) PE 13.0x / PB 2.30x",
-          "華東(8110) PE 7.8x / PB 0.96x",
-          "超豐(2441) PE 13.6x / PB 1.85x"
+          "捷創科技(7810) PE 15.1x / PB 3.38x",
+          "竑騰(7751) PE 26.7x / PB 7.73x",
+          "逸昌(3567) PE 17.5x / PB 1.30x",
+          "微矽電子-創(8162) PE 29.0x / PB 1.87x",
+          "久元(6261) PE 11.3x / PB 1.01x",
+          "台星科(3265) PE 14.9x / PB 2.21x",
+          "聯鈞(3450) PE 37.0x / PB 6.58x",
+          "同欣電(6271) PE 20.2x / PB 1.55x"
         ],
-        "peer_basis": "官方產業別「同標的」＋細分領域「半導體 > IC封裝測試」之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）"
+        "peer_basis": "官方產業別「半導體業」＋細分領域「半導體 > IC封裝測試」之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）"
       },
-      "news_filtered_count": 0
+      "news_filtered_count": 0,
+      "change_badge": "🔔 狀態變動：投標進行中 ➔ 已截標・待開標"
     },
     {
       "security_name": "仲恩生醫",
@@ -339,21 +340,21 @@
       "underwriter": "台中銀",
       "award_fee_rate": "5",
       "total_award_amount": "0",
-      "status_code": "bidding",
-      "status_label": "投標進行中",
-      "days_left": 0,
-      "countdown_text": "今日截止投標！",
+      "status_code": "waiting_open",
+      "status_label": "已截標・待開標",
+      "days_left": 1,
+      "countdown_text": "距離開標還有 1 天",
       "estimated_min_bid_value": 130000,
       "estimated_min_margin": 65400,
       "twse_url": "https://www.twse.com.tw/zh/announcement/auction.html",
       "company_profile": {
         "base_code": "7729",
         "base_name": "仲恩生醫",
-        "official_industry": "生技醫療業",
-        "industry": "生技醫療業（幹細胞開發）",
-        "business_scope": "幹細胞新藥研發",
+        "official_industry": "",
+        "industry": "幹細胞收集儲存",
+        "business_scope": "Stemchymal100.00% (2023年)",
         "revenue_mix": "Stemchymal100.00% (2023年)",
-        "capital_text": "8.07 億元",
+        "capital_text": "",
         "chairman": "王玲美",
         "founded_date": "96/12/18",
         "website": "http://www.steminent.com/",
@@ -365,10 +366,10 @@
         "roa": "-7.00%",
         "bps": "11.63",
         "debt_ratio": "8.95%",
-        "latest_month_label": "115/11",
-        "latest_month_revenue": "0",
+        "latest_month_label": "",
+        "latest_month_revenue": "",
         "latest_month_yoy": "",
-        "accumulated_revenue": "0",
+        "accumulated_revenue": "",
         "accumulated_yoy": "",
         "latest_quarter_label": "115.3Q",
         "latest_quarter_revenue": "0 百萬元",
@@ -378,25 +379,25 @@
       },
       "news": [
         {
+          "title": "仲恩生醫上市倒數 公開申購明開跑、每股130元競拍底價",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QajUybkJEdlp4MWJEd2R1S005TVRJc2hoS3ZzNlBJTl92VTRHNEpyVnlLQVNXOTJUQS1CbXpXWkdTdW9EUTdmLUJtQXUyU19TazR0Q3hTZ0F1VHcwb3BXNTZsZy1XZUh1eF93TV9TMzJJU3BhNXhqQXFB?oc=5",
+          "source": "BigGo 財經",
+          "published_at": "2026/12/29 19:25",
+          "sort_time": "2026-12-29T19:25:00+08:00"
+        },
+        {
           "title": "仲恩生醫明起公開申購 明年1月12日掛牌上市",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8tOGdIME9uSDNPTTlsamJOd25ONEVZR2NvVkd0QWh4WFl2RUliZjdxQXJvLW9NUkNKMG13T0djVzlCSEw1MVB4S3kwVkxHcms?oc=5",
-          "source": "鉅亨網",
-          "published_at": "2026/12/29 11:37",
-          "sort_time": "2026-12-29T11:37:20+08:00"
+          "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOaHRyb2E3WWU2VTJ5NmhmN1ExaG4zZmx2SzdhTDNtZkg0a190VnpkR05uRk80MS1BQ2Jsam5sQS02LWh2bVJUTXpZal8yTlNhcF9jdHp4V1dfcjZBeGk5cXFyaGlEV2MzWmM1RjNPd3VpRlZOTDQyRzV0bVNyRmdpVElCQjRPbWRYOWdZUHlzR1ZKOEJMSHo2ZnZ5QlVVbjR0aHFyejM5WVp1cU9abldGd3lHRG8tYTZ4czlHZ2xiY0paZUdDeldnWXpLS0VrRUNJS3NHRDZhc0MxekE4RldHaEVka3BoNkVzS3RfT2EwekRFek5VeDREcXMtSGctc3hqQTRybG91UXUtcjdQZ3BCZXV1OVlrdEhkMHRRNF91cGdRUWVjQVZrVFlLYVBseEJxSVdZMnMxNmQ?oc=5",
+          "source": "Yahoo股市",
+          "published_at": "2026/12/29 12:22",
+          "sort_time": "2026-12-29T12:22:18+08:00"
         },
         {
-          "title": "生技新兵報到！仲恩生醫競拍今截止 明年1/12正式掛牌上市",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FSkJ2WmIyaEtFVS1wR2lKTUNJcC0zWmx2Z1B5cmpubzZmREFpOGtKdDJKS0NSb2dEamh0TkItZ1FYYUlLUzZ2c1BMckdQbXM?oc=5",
-          "source": "TVBS",
-          "published_at": "2026/12/29 08:53",
-          "sort_time": "2026-12-29T08:53:00+08:00"
-        },
-        {
-          "title": "《興櫃股》仲恩生醫競拍今截止 底價130元、明年1月12日轉上市",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR3B1Uks2U19jSUE1LTZGRThRbHczNE9vZWlZTmw2SXhtUjI2d2VuZGtJRVhNSHRaQUM1ZXlFZUMwNkNfT3hpbktTY0tVdnpsejZhNDExSjFDQ3FZaWpIVjNEZkJRYlFQaUluNXNiOHkyOUFYVkl4TmpSNUt1ZGtOQ21yVUZoSlcy?oc=5",
-          "source": "富聯網",
-          "published_at": "2026/12/29 08:48",
-          "sort_time": "2026-12-29T08:48:00+08:00"
+          "title": "仲恩生醫12/30啟動公開申購、明年1/12上市 加速幹細胞新藥國際授權",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KWHZYNmthVW1NR1VyN3FBcUNyTE5zQWRKNV9jaUFQUXByRFNyUnhuTjBMWkYwM0dkbnJXQU5hcl81VG1SWFRiaXo1Uldfc3MzSzRqb1ZHcC1QLVRtZ1JMSVpOeFRDNk0?oc=5",
+          "source": "環球生技月刊",
+          "published_at": "2026/12/29 10:37",
+          "sort_time": "2026-12-29T10:37:28+08:00"
         },
         {
           "title": "瞄準《一公升的眼淚》商機 「孤兒藥」廠仲恩生醫明年元月中掛牌",
@@ -444,8 +445,8 @@
           "operating_margin": "N/A",
           "latest_quarter_label": "115.3Q",
           "latest_quarter_eps": "-0.93 元",
-          "latest_month_label": "115/11",
-          "latest_month_revenue": "0",
+          "latest_month_label": "",
+          "latest_month_revenue": "",
           "latest_month_yoy": "",
           "note": "年度毛利率的歷年資料目前未涵蓋，僅列最新一期；完整數字請見公開說明書。"
         },
@@ -503,7 +504,7 @@
               "max": 3.19
             },
             "count": 11,
-            "industry": "生技醫療業",
+            "industry": "幹細胞收集儲存",
             "names": [
               "科明",
               "吉晟生",
@@ -600,307 +601,54 @@
         "latest_doc_title": "公開說明書"
       },
       "peer_pe": {
-        "has_peers": false,
-        "source": "臺灣證券交易所、櫃買中心公開之個股本益比、股價淨值比及殖利率"
-      },
-      "news_filtered_count": 0
-    },
-    {
-      "security_name": "超秦",
-      "security_code": "8345",
-      "base_code": "8345",
-      "market": "集中交易市場",
-      "issue_type": "初上市",
-      "security_category": "股票 (IPO/現增)",
-      "is_cb": false,
-      "auction_method": "美國標",
-      "bid_start_date": "2026/12/22",
-      "bid_end_date": "2026/12/24",
-      "open_bid_date": "2026/12/29",
-      "listing_date": "2027/01/08",
-      "auction_quantity": "4,094",
-      "min_price": "23.48",
-      "min_bid_quantity": "1",
-      "max_bid_quantity": "588",
-      "margin_percentage": "50",
-      "processing_fee": "400",
-      "underwriter": "國泰",
-      "award_fee_rate": "5",
-      "total_award_amount": "116,098,300",
-      "status_code": "waiting_open",
-      "status_label": "已截標・待開標",
-      "days_left": 0,
-      "countdown_text": "今日開標！",
-      "estimated_min_bid_value": 23480,
-      "estimated_min_margin": 12140,
-      "twse_url": "https://www.twse.com.tw/zh/announcement/auction.html",
-      "company_profile": {
-        "base_code": "8345",
-        "base_name": "超秦",
-        "official_industry": "農業科技",
-        "industry": "農業科技（加工食品）",
-        "business_scope": "電宰家禽及生鮮肉品買賣、肉品加工及加工肉品買賣、商品買賣",
-        "revenue_mix": "白肉雞肉品75.29%、加工肉品16.16%、有色雞肉品8.40%、其他0.14% (2025年)",
-        "capital_text": "6.00 億元",
-        "chairman": "卓靖倫",
-        "founded_date": "74/10/23",
-        "website": "https://www.qinchicken.com/",
-        "profit_period": "115.3Q",
-        "gross_margin": "18.38%",
-        "operating_margin": "8.26%",
-        "pretax_margin": "8.89%",
-        "roe": "4.78%",
-        "roa": "3.17%",
-        "bps": "29.50",
-        "debt_ratio": "34.24%",
-        "latest_month_label": "115/11",
-        "latest_month_revenue": "3.74 億元",
-        "latest_month_yoy": "5.59%",
-        "accumulated_revenue": "38.70 億元",
-        "accumulated_yoy": "6.37%",
-        "latest_quarter_label": "115.3Q",
-        "latest_quarter_revenue": "11.42 億元",
-        "latest_quarter_net_income": "82 百萬元",
-        "latest_quarter_eps": "1.37 元",
-        "recent_4q_eps": "4.21 元 (近4季累計)"
-      },
-      "news": [
-        {
-          "title": "超秦12/28起開放申購 1/8掛牌上市",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQLWdaMXVsRk9aZ1ZXZUdxemhES0VQZ3JySkFoMnZmalhEV0hEeFNFckJLTDBkUVE3SWJFeFhJdVlmQ1JYcmJfVEJzc2o5QTQ3V1JpZWJXR1dDZzQ3V05SSDlvVnQzTFA3Mm1WMHd1d1dqQ0w0OVVjdk13QXNyaFhyNGF4WWJRV2lOQ0RTVmlVNHc0RmdsUGMwaFBnaVRaUVkydE1LWExyV1FnQ3ZyR3EySlFjbmJpTnZZMGVGLTlyZ1JEel9EVWpaMEVmSGFOOVhHdGhKQjRiTHVtR0dIcU9QOUJ6UQ?oc=5",
-          "source": "Yahoo新聞",
-          "published_at": "2026/12/28 18:34",
-          "sort_time": "2026-12-28T18:34:40+08:00"
-        },
-        {
-          "title": "缺工反而賺錢！超秦AI加工雙引擎升毛利明年元月8日上市",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ESlBtcGFlV2gtc0pud0hMcHBsa2JSVkNBTVFfeHl6Q01ydEhtdUdEaWVLRjZ5SjJwdDFmUTBzVW9Cb2JnQ21vRDRKcw?oc=5",
-          "source": "三立新聞",
-          "published_at": "2026/12/28 16:30",
-          "sort_time": "2026-12-28T16:30:13+08:00"
-        },
-        {
-          "title": "吃貨經濟發威！饗賓 IPO 凍資 137 億元、超秦 12/28 起公開申購",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5UXV5WWtqV2hpa25yVnNnYlUwUWNoYjJGTUdPQzRNa3lGX3FlWXdVUng1VTJCWTRsTjlXeE5VQW5WbEVlS1hNRUhuQTdycWZSbXY1Q045R3J6d3YxU2lCSGF3YXk?oc=5",
-          "source": "TechNews 科技新報",
-          "published_at": "2026/12/28 16:19",
-          "sort_time": "2026-12-28T16:19:52+08:00"
-        },
-        {
-          "title": "超秦新股12月28日起開放申購 預計明年1月8日掛牌上市",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SaG9xdWloZ3poOEhLd2hYOE85cWhBbjFZUEJzRldzWFN3VGVUY0tFa2lROVEzd3FEVWVaOU9scEwyNWFrLUd0blFzUUpMdElfZTVUTXp2d2hwNm_SAWBBVV95cUxQd1k1eUFMYmNjd2JTek54VmotVDJnb1JYRUo5cVFiRmpBQWt4TjFGYmtzWUluZGpYSmUzeHdzM3hXVUVyRlVpWFdLNHRzM1MwZGF3d05rdjFxTFJnY29famo?oc=5",
-          "source": "經濟日報",
-          "published_at": "2026/12/28 10:19",
-          "sort_time": "2026-12-28T10:19:43+08:00"
-        }
-      ],
-      "fact_sheet": {
-        "financials": {
-          "annual": [
-            {
-              "year": "民國 114 年",
-              "roc_year": 114,
-              "revenue_m": 3990.0,
-              "net_income_m": 209.0,
-              "eps": 4.02
-            },
-            {
-              "year": "民國 113 年",
-              "roc_year": 113,
-              "revenue_m": 3590.0,
-              "net_income_m": 130.0,
-              "eps": 2.68
-            },
-            {
-              "year": "民國 112 年",
-              "roc_year": 112,
-              "revenue_m": 3763.0,
-              "net_income_m": 141.0,
-              "eps": 5.28
-            }
-          ],
-          "annual_source": "公開財務報告（年報），經第三方資料平台彙整",
-          "latest_period": "115.3Q",
-          "gross_margin": "18.38%",
-          "operating_margin": "8.26%",
-          "latest_quarter_label": "115.3Q",
-          "latest_quarter_eps": "1.37 元",
-          "latest_month_label": "115/11",
-          "latest_month_revenue": "3.74 億元",
-          "latest_month_yoy": "5.59%",
-          "note": "年度毛利率的歷年資料目前未涵蓋，僅列最新一期；完整數字請見公開說明書。"
-        },
-        "premium": {
-          "floor_price": 23.48,
-          "emerging_avg_price": 42.54,
-          "emerging_days": 5,
-          "emerging_from": "2026-12-15",
-          "emerging_to": "2026-12-21",
-          "discount_pct": 44.8,
-          "source": "證交所競拍公告；櫃買中心興櫃個股歷史行情"
-        },
-        "history": {
-          "window_days": 365,
-          "from": "2026-01-07",
-          "to": "2026-12-29",
-          "all": {
-            "lowest_win_to_floor": {
-              "n": 71,
-              "mean": 1.37,
-              "min": 1.0,
-              "p25": 1.05,
-              "median": 1.2,
-              "p75": 1.38,
-              "max": 3.32
-            },
-            "avg_win_to_floor": {
-              "n": 71,
-              "mean": 1.47,
-              "min": 1.02,
-              "p25": 1.17,
-              "median": 1.27,
-              "p75": 1.51,
-              "max": 3.68
-            },
-            "count": 71
-          },
-          "same_industry": {
-            "lowest_win_to_floor": {
-              "n": 1,
-              "mean": 1.15,
-              "min": 1.15,
-              "p25": 1.15,
-              "median": 1.15,
-              "p75": 1.15,
-              "max": 1.15
-            },
-            "avg_win_to_floor": {
-              "n": 1,
-              "mean": 1.21,
-              "min": 1.21,
-              "p25": 1.21,
-              "median": 1.21,
-              "p75": 1.21,
-              "max": 1.21
-            },
-            "count": 1,
-            "industry": "農業科技",
-            "names": [
-              "超秦"
-            ]
-          },
-          "source": "臺灣證券交易所競價拍賣公告之開標結果"
-        },
-        "risk_checklist": [
-          {
-            "kind": "negative",
-            "label": "興櫃近 5 日均量低於 100 張",
-            "flagged": true,
-            "fact": "近 5 日均量 24.9 張（2026-12-15 ~ 2026-12-21）",
-            "source": "櫃買中心興櫃個股歷史行情"
-          },
-          {
-            "kind": "negative",
-            "label": "競拍張數超過興櫃近 5 日均量的 10 倍",
-            "flagged": true,
-            "fact": "競拍 4,094 張，為近 5 日均量的 164.4 倍",
-            "source": "證交所競拍公告、櫃買中心興櫃個股歷史行情"
-          },
-          {
-            "kind": "negative",
-            "label": "競拍底價高於或等於興櫃近期均價",
-            "flagged": false,
-            "fact": "底價 23.48 元；興櫃近 5 日均價 42.54 元",
-            "source": "證交所競拍公告、櫃買中心興櫃個股歷史行情"
-          },
-          {
-            "kind": "negative",
-            "label": "最近一個月營收較去年同期減少",
-            "flagged": false,
-            "fact": "115/11 營收年增率 5.59%",
-            "source": "公開資訊觀測站月營收（經第三方資料平台彙整）"
-          },
-          {
-            "kind": "negative",
-            "label": "最近一季每股盈餘為負",
-            "flagged": false,
-            "fact": "115.3Q EPS 1.37 元",
-            "source": "公開財務報告（經第三方資料平台彙整）"
-          },
-          {
-            "kind": "negative",
-            "label": "最近年度每股盈餘低於前一年度",
-            "flagged": false,
-            "fact": "民國 114 年 EPS 4.02 元；民國 113 年 EPS 2.68 元",
-            "source": "公開財務報告（年報，經第三方資料平台彙整）"
-          },
-          {
-            "kind": "positive",
-            "label": "競拍底價低於興櫃近期均價",
-            "flagged": true,
-            "fact": "底價 23.48 元；興櫃近 5 日均價 42.54 元（低 44.8%）",
-            "source": "證交所競拍公告、櫃買中心興櫃個股歷史行情"
-          },
-          {
-            "kind": "positive",
-            "label": "最近一個月營收較去年同期增加",
-            "flagged": true,
-            "fact": "115/11 營收年增率 5.59%",
-            "source": "公開資訊觀測站月營收（經第三方資料平台彙整）"
-          },
-          {
-            "kind": "positive",
-            "label": "最近一季每股盈餘為正",
-            "flagged": true,
-            "fact": "115.3Q EPS 1.37 元",
-            "source": "公開財務報告（經第三方資料平台彙整）"
-          },
-          {
-            "kind": "positive",
-            "label": "最近年度每股盈餘高於前一年度",
-            "flagged": true,
-            "fact": "民國 114 年 EPS 4.02 元；民國 113 年 EPS 2.68 元",
-            "source": "公開財務報告（年報，經第三方資料平台彙整）"
-          }
-        ]
-      },
-      "summary_overview": "【超秦 (8345)】為集中交易市場之「初上市」競拍案，由國泰證券主辦。本次競拍數量共 4,094 張，最低投標底價為 23.48 元（每標單最低預估保證金加處理費約 NT$ 12,140 元）。投標期間為 2026/12/22 至 2026/12/24，預計於 2026/12/29 開標、2027/01/08 撥券掛牌。",
-      "mops": {
-        "mops_prospectus_url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=8345&year=115&mtype=B",
-        "mops_company_url": "https://mops.twse.com.tw/mops/web/t05st03?co_id=8345",
-        "latest_doc_title": "公開說明書"
-      },
-      "peer_pe": {
         "has_peers": true,
         "source": "臺灣證券交易所、櫃買中心公開之個股本益比、股價淨值比及殖利率",
-        "data_date": "115/12/28",
-        "avg_pe": 13.7,
-        "median_pe": 13.2,
-        "pe_p25": 12.1,
-        "pe_p75": 16.0,
-        "avg_pb": 2.64,
-        "avg_yield": 5.71,
-        "peer_count": 8,
+        "data_date": "115/12/29",
+        "avg_pe": 24.7,
+        "median_pe": 15.8,
+        "pe_p25": 14.5,
+        "pe_p75": 32.0,
+        "avg_pb": 2.43,
+        "avg_yield": 3.64,
+        "peer_count": 5,
         "sampled_peers": [
-          "卜蜂(1215) PE 13.7x / PB 2.72x",
-          "大成(1210) PE 12.2x / PB 1.61x",
-          "統一(1216) PE 18.2x / PB 3.02x",
-          "大統益(1232) PE 16.0x / PB 4.42x",
-          "八方雲集(2753) PE 12.7x / PB 3.24x",
-          "皇家可口(7791) PE 11.6x / PB 1.10x",
-          "鮮活果汁-KY(1256) PE 8.8x / PB 1.31x",
-          "中保科(9917) PE 16.0x / PB 3.69x"
+          "長聖(6712) PE 32.0x / PB 5.11x",
+          "訊聯(1784) PE 49.2x / PB 2.23x",
+          "和迅(6986) PE 11.8x / PB 1.52x",
+          "進階(3118) PE 14.5x / PB 1.69x",
+          "樂斯科(6662) PE 15.8x / PB 1.62x"
         ],
-        "peer_basis": "細分領域「食品 > 原物料、食品 > 加工食品、食品 > 冷凍、罐頭、脫水、醃漬食品 等 4 個細分領域」之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）；同官方產業別的同業不足，已納入同細分領域的其他產業別公司"
+        "peer_basis": "官方產業別「同標的」＋細分領域「再生醫療 > 幹細胞收集儲存、再生醫療 > 幹細胞開發、再生醫療 > 臨床實驗、移植技術、疾病治療」之上市櫃公司，共 5 家（排除虧損或本益比逾 100 倍者）"
       },
-      "news_filtered_count": 1
+      "news_filtered_count": 0,
+      "change_badge": "🔔 狀態變動：投標進行中 ➔ 已截標・待開標"
     }
   ],
   "disclaimer": "本服務僅為公開市場資訊之自動化彙整與歷史統計工具，內容不構成任何投資建議、買賣推介或獲利保證，投資人應獨立判斷並自負盈虧。",
   "changes": {
-    "has_changes": false,
+    "has_changes": true,
     "new_items": [],
-    "status_changed_items": [],
-    "summary_list": []
+    "status_changed_items": [
+      {
+        "security_code": "7669",
+        "security_name": "碩正",
+        "old_status_code": "bidding",
+        "old_status_label": "投標進行中",
+        "new_status_code": "waiting_open",
+        "new_status_label": "已截標・待開標"
+      },
+      {
+        "security_code": "7729",
+        "security_name": "仲恩生醫",
+        "old_status_code": "bidding",
+        "old_status_label": "投標進行中",
+        "new_status_code": "waiting_open",
+        "new_status_label": "已截標・待開標"
+      }
+    ],
+    "summary_list": [
+      "🔔 狀態變動：碩正 (7669) 由「投標進行中」轉為「已截標・待開標」",
+      "🔔 狀態變動：仲恩生醫 (7729) 由「投標進行中」轉為「已截標・待開標」"
+    ]
   }
 }
