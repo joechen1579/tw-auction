@@ -1,111 +1,111 @@
 {
   "edition": "subscriber",
-  "updated_at": "2026-12-31 09:43:56 (TST)",
-  "reference_date": "2026/12/31",
+  "updated_at": "2027-01-01 09:54:54 (TST)",
+  "reference_date": "2027/01/01",
   "source_url": "https://www.twse.com.tw/zh/announcement/auction.html",
   "stats": {
-    "total_active": 1,
+    "total_active": 2,
     "bidding_count": 0,
-    "upcoming_count": 0,
-    "waiting_open_count": 1,
-    "ipo_stock_count": 1,
+    "upcoming_count": 2,
+    "waiting_open_count": 0,
+    "ipo_stock_count": 2,
     "cb_count": 0
   },
   "auctions": [
     {
-      "security_name": "仲恩生醫",
-      "security_code": "7729",
-      "base_code": "7729",
-      "market": "集中交易市場",
-      "issue_type": "初上市",
+      "security_name": "山太士",
+      "security_code": "3595",
+      "base_code": "3595",
+      "market": "櫃檯買賣",
+      "issue_type": "初上櫃",
       "security_category": "股票 (IPO/現增)",
       "is_cb": false,
       "auction_method": "美國標",
-      "bid_start_date": "2026/12/24",
-      "bid_end_date": "2026/12/29",
-      "open_bid_date": "2026/12/31",
-      "listing_date": "2027/01/12",
-      "auction_quantity": "6,337",
-      "min_price": "130",
+      "bid_start_date": "2027/01/05",
+      "bid_end_date": "2027/01/07",
+      "open_bid_date": "2027/01/11",
+      "listing_date": "2027/01/20",
+      "auction_quantity": "4,392",
+      "min_price": "210",
       "min_bid_quantity": "1",
-      "max_bid_quantity": "802",
+      "max_bid_quantity": "549",
       "margin_percentage": "50",
       "processing_fee": "400",
-      "underwriter": "台中銀",
+      "underwriter": "永豐金",
       "award_fee_rate": "5",
       "total_award_amount": "0",
-      "status_code": "waiting_open",
-      "status_label": "已截標・待開標",
-      "days_left": 0,
-      "countdown_text": "今日開標！",
-      "estimated_min_bid_value": 130000,
-      "estimated_min_margin": 65400,
+      "status_code": "upcoming",
+      "status_label": "即將開始投標",
+      "days_left": 4,
+      "countdown_text": "距離開始投標還有 4 天",
+      "estimated_min_bid_value": 210000,
+      "estimated_min_margin": 105400,
       "twse_url": "https://www.twse.com.tw/zh/announcement/auction.html",
       "company_profile": {
-        "base_code": "7729",
-        "base_name": "仲恩生醫",
-        "official_industry": "生技醫療業",
-        "industry": "生技醫療業（幹細胞開發）",
-        "business_scope": "幹細胞新藥研發",
-        "revenue_mix": "Stemchymal100.00% (2023年)",
-        "capital_text": "8.07 億元",
-        "chairman": "王玲美",
-        "founded_date": "96/12/18",
-        "website": "http://www.steminent.com/",
+        "base_code": "3595",
+        "base_name": "山太士",
+        "official_industry": "光電業",
+        "industry": "光電業（生產製程及檢測設備）",
+        "business_scope": "半導體材料、光學材料、電子材料",
+        "revenue_mix": "半導體材料67.80%、光學材料30.34%、電子材料1.86% (2025年)",
+        "capital_text": "4.07 億元",
+        "chairman": "發言人電話",
+        "founded_date": "84/10/03",
+        "website": "http://www.amctape.com/",
         "profit_period": "115.3Q",
-        "gross_margin": "N/A",
-        "operating_margin": "N/A",
-        "pretax_margin": "N/A",
-        "roe": "-7.70%",
-        "roa": "-7.00%",
-        "bps": "11.63",
-        "debt_ratio": "8.95%",
+        "gross_margin": "77.42%",
+        "operating_margin": "58.18%",
+        "pretax_margin": "58.78%",
+        "roe": "14.33%",
+        "roa": "11.72%",
+        "bps": "22.21",
+        "debt_ratio": "17.22%",
         "latest_month_label": "115/11",
-        "latest_month_revenue": "0",
-        "latest_month_yoy": "",
-        "accumulated_revenue": "0",
-        "accumulated_yoy": "",
+        "latest_month_revenue": "8,896 萬元",
+        "latest_month_yoy": "162.24%",
+        "accumulated_revenue": "7.75 億元",
+        "accumulated_yoy": "73.68%",
         "latest_quarter_label": "115.3Q",
-        "latest_quarter_revenue": "0 百萬元",
-        "latest_quarter_net_income": "-75 百萬元",
-        "latest_quarter_eps": "-0.93 元",
-        "recent_4q_eps": "-3.94 元 (近4季累計)"
+        "latest_quarter_revenue": "2.58 億元",
+        "latest_quarter_net_income": "1.21 億元",
+        "latest_quarter_eps": "2.97 元",
+        "recent_4q_eps": "7.49 元 (近4季累計)"
       },
       "news": [
         {
-          "title": "2027開年現賺3400元小禮包！仲恩生醫申購今啟動 近1700張名額開搶",
-          "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPZ0RkNEtLQkk4R1hUTnJMbnZHUXV5QkotSEd3eEJ6cGJaRnpVeHFPYTBXUlFHTXdRUmJrVjN0cHFOV3dGZ2lzRG9lcE5SVkZTNi1KSHRxckFGemZTdmZNQi0xSU1mOEd5c1VVOGN3MVdRMDJNNUJzdklESUZsOTBBMGRrYXEwTnZCVG5fMXhYUTdfc2E5bVVvcTRBbkF5U2JTOHlKQ01rdTVRSkVOY05KOFJ0UXBPLTdDbzgzUWNoZVpQUFJGMVctT1pmTmZ3Y2ZUblBKOGZoS2FUSUhtb2FMdFdOZXZWOVJpWmlBM1Vib1haV3pLMjV6RmJmNHhJcDRBNmJuRC1IUGRTbFN6cjBpeWtDTmMyRmhZMWNBTm5BZHN4ZGFaX05ZYmk3NnFrZFVhQjNJOXRMWXpHeVphcTNkRkVGMVJwWnU0RTRNZnN2d0lhZ2tIeC0wVDFFT1NGRlZTV0tKNHJfS2s4NlpiZWdtY3lRTzhvSndKeWhsMDFnaXROdw?oc=5",
-          "source": "Yahoo股市",
-          "published_at": "2026/12/30 18:48",
-          "sort_time": "2026-12-30T18:48:00+08:00"
+          "title": "《DJ專訪》山太士靠`Me First`搶進AI測試、先進封裝",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRmc5ckI1TWlFYUF6ZlF5WmQ3cDNSdDg5T2hpSXRFM21rZDMyRDQwc3JmQzdVX3pCNW9HZndpUnpNX0Yta1pOazhheW52R3FleDRFbFJGT1A3QlZSVUNNNFkyalFUal9SM3BzN0dlN2dla3IyU3RKaUlab2Z4OEQtM2J5NWxjTTBhTzhCcklEX0dUMWQ3QmllUDJOLU8?oc=5",
+          "source": "台視全球資訊網",
+          "published_at": "2026/12/31 12:17",
+          "sort_time": "2026-12-31T12:17:52+08:00"
         },
         {
-          "title": "仲恩生醫明起公開申購；冀整合國際細胞治療產業鏈 - 頭條新聞 - 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMlJKT1N4ekdVa3BUcEh2SGdxU3VXOVRpcGRyUGI4NHRmTWU1cmZLRmNDdGY0VFltMzJUOGxrempxWDgxbGRIeHBxSnlZQ3VoXzY5aUR0YXI2YTNZUmtRTDFTT3JoZEJGR2tCejFsQ1NYbE16VUozQmd3b2p0aDVzRm9FWVl6VDMzWGJQV3FXTzdsUQ?oc=5",
+          "title": "《DJ專訪》山太士靠`Me First`搶進AI測試、先進封裝 - 頭條新聞 - 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORVZQLUxTQVo5R3hVOEZ2QW1tUTIyUXlYV1puREMyTWVBVTRKMkctbFFUZUNjVVlXak81TVpRa0Y4NDEwdEhhNE1JN3FTdjNGRkI0d2ZYb05GOG9kWmdPaUR5Y29ydkxzRDZlNVdPOEo0QzNOcW1CTkdOcDZ1QVlldEVLSXZad3FhT1h6MEJFbmJidw?oc=5",
           "source": "MoneyDJ理財網",
-          "published_at": "2026/12/29 11:38",
-          "sort_time": "2026-12-29T11:38:00+08:00"
+          "published_at": "2026/12/31 10:32",
+          "sort_time": "2026-12-31T10:32:00+08:00"
         },
         {
-          "title": "仲恩生醫12/30啟動公開申購、明年1/12上市 加速幹細胞新藥國際授權",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KWHZYNmthVW1NR1VyN3FBcUNyTE5zQWRKNV9jaUFQUXByRFNyUnhuTjBMWkYwM0dkbnJXQU5hcl81VG1SWFRiaXo1Uldfc3MzSzRqb1ZHcC1QLVRtZ1JMSVpOeFRDNk0?oc=5",
-          "source": "環球生技月刊",
-          "published_at": "2026/12/29 10:37",
-          "sort_time": "2026-12-29T10:37:28+08:00"
+          "title": "興櫃：山太士(3595)初次上櫃現增610萬股，每股暫定252元，1/8-1/12公開申購",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMDlLRE5mdnFPMFNVaTdrUUZoUllCZjBoTG1lWGpzVG9jYmdUejRPOUVkMU82amdRVWI0WTNUV2tBckFvOXdfUUZhZ1gybXBpOGd1Rko0NkpYbl9WeEc2TnB1ZE9NTHdEd2VBV0pBWXpuSzZneFA0ZnZiWlZSUW93NDRPNy1xMnc2?oc=5",
+          "source": "富聯網",
+          "published_at": "2026/12/30 15:33",
+          "sort_time": "2026-12-30T15:33:00+08:00"
         },
         {
-          "title": "生技新兵報到！仲恩生醫競拍今截止 明年1/12正式掛牌上市",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95QTVmU3IxLVJwSmZpWFVMbkdTSGY2MURuU0Nfdm5yS1VEc29NTllKVlFtd3NyTExOYVpyWFQtWE8xMG5Kd09wQjJlUDJwV2s?oc=5",
-          "source": "TVBS新聞",
-          "published_at": "2026/12/29 08:53",
-          "sort_time": "2026-12-29T08:53:00+08:00"
+          "title": "山太士:公告本公司初次上櫃現金增資委託代收及存儲價款機構",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBabEVNMXF2VFpFcnpsTGxJOTdva2VWTlk2M0dRN0pzMFFmWWhVNEZ2UklCbUJPN2ZlQ2JmRkNCQ2R6cVJ6LTZQVWhkQUdFTEE?oc=5",
+          "source": "鉅亨網",
+          "published_at": "2026/12/30 15:26",
+          "sort_time": "2026-12-30T15:26:30+08:00"
         },
         {
-          "title": "仲恩生醫(7729)將於115年12月16日召開股票上市前業績發表會- 生技投資第一站",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqSmk4dWNqNWtGdGN2eTZxcTRRUDZZSlpqRmlYWFgxTWNRYVpibFR5MXFHLTc3VEJNU3d0Y0phV2dkemlwazd2VnMweFJSOFBvRzhGYXo4VzRlcHNUYmRBRzNzOVFTbnZ5djYzaHpISmZuLWM?oc=5",
-          "source": "生技投資第一站-Genet觀點",
-          "published_at": "2026/12/09 16:00",
-          "sort_time": "2026-12-09T16:00:00+08:00"
+          "title": "從光電跨進半導體，山太士(3595)靠探針清潔、抗翹曲等材料配方破解先進封裝與測試難題！｜豐雲學堂2026 年 12 月",
+          "url": "https://news.google.com/rss/articles/CBMivARBVV95cUxOanhLdEcwSldTTVZrRGwzTHlEUE5mZWlBa2R4S3o4Wk9XV1BHb2xyWWxTRWNQTUxKTVlBaVBBMzRxeEFJUnVoakdVYjBVOENPbzBTSVZDd1k0NHgzZW9mT1FULU44VDdteFBreEJSaXViYU5RdnVlYzNIOWIxX3ZqMGNTM1ZQNV9DejVhOGE3SUpTV0NKZzVjUWsyRnRLTFF3WVh5ZTY1Y3d3T05JX1dCSTJiUFJ1TEZzd1IwZnBoeVRobDdqSjlmMGMxWHowNkhQbEQ4MmY4N3FYZV9vQ1V4dkFKSGo1VkNCMEFZZTNOc3lMcHVuQTFhbG9tamNBVGFfQ1dWSHE3WEVwd1dpUTNLdG9ZdzNvR3hUWEpVd18xTkpLM3E1SzNWRUZnRS1WMWx1VW1vUUpOTkQ0cHBObVJkV3VmcE5aM1JrUW56X0VvaFhLcXhCNUYzQzRtSWR4UWVCNkUxQl9NcE9VMHVJeUY3aXB0V2dBcUZIWjd2ZDlNYkxobUhPWjdqTnB3OHlzZG1VNmZJdVFzaFR2SlFSSVJyYTgwbU41NHg5ekhrY2c3M196czI0c3VCeElDSXJ2eGlaelJmbE0xendxMGM3emRSYjFRc053NXlNYXcxNWFRTUZRNGEwREpCUmhfUGxVQUFDcm5CckY4U3gyMmpjc2JCY0lVM0I4cXRrRUw1R1hXbmREV0JqQ3p1MTZfQzZzcENYR2k2OTBvcTdxT0VaRl9Cb21ZMzlCVTZsNERlSA?oc=5",
+          "source": "永豐金證券",
+          "published_at": "2026/12/10 19:17",
+          "sort_time": "2026-12-10T19:17:48+08:00"
         }
       ],
       "fact_sheet": {
@@ -114,53 +114,53 @@
             {
               "year": "民國 114 年",
               "roc_year": 114,
-              "revenue_m": 0.0,
-              "net_income_m": -174.0,
-              "eps": -2.95
+              "revenue_m": 499.0,
+              "net_income_m": 145.0,
+              "eps": 4.41
             },
             {
               "year": "民國 113 年",
               "roc_year": 113,
-              "revenue_m": 0.0,
-              "net_income_m": -159.0,
-              "eps": -2.84
+              "revenue_m": 167.0,
+              "net_income_m": -34.0,
+              "eps": -1.28
             },
             {
               "year": "民國 112 年",
               "roc_year": 112,
-              "revenue_m": 1.0,
-              "net_income_m": -129.0,
-              "eps": -2.67
+              "revenue_m": 223.0,
+              "net_income_m": 5.0,
+              "eps": 0.18
             }
           ],
           "annual_source": "公開財務報告（年報），經第三方資料平台彙整",
           "latest_period": "115.3Q",
-          "gross_margin": "N/A",
-          "operating_margin": "N/A",
+          "gross_margin": "77.42%",
+          "operating_margin": "58.18%",
           "latest_quarter_label": "115.3Q",
-          "latest_quarter_eps": "-0.93 元",
+          "latest_quarter_eps": "2.97 元",
           "latest_month_label": "115/11",
-          "latest_month_revenue": "0",
-          "latest_month_yoy": "",
+          "latest_month_revenue": "8,896 萬元",
+          "latest_month_yoy": "162.24%",
           "note": "年度毛利率的歷年資料目前未涵蓋，僅列最新一期；完整數字請見公開說明書。"
         },
         "premium": {
-          "floor_price": 130.0,
-          "emerging_avg_price": 165.19,
+          "floor_price": 210.0,
+          "emerging_avg_price": 405.68,
           "emerging_days": 5,
-          "emerging_from": "2026-12-17",
-          "emerging_to": "2026-12-23",
-          "discount_pct": 21.3,
+          "emerging_from": "2026-12-24",
+          "emerging_to": "2026-12-31",
+          "discount_pct": 48.2,
           "source": "證交所競拍公告；櫃買中心興櫃個股歷史行情"
         },
         "history": {
           "window_days": 365,
           "from": "2026-01-07",
-          "to": "2026-12-29",
+          "to": "2026-12-31",
           "all": {
             "lowest_win_to_floor": {
-              "n": 71,
-              "mean": 1.37,
+              "n": 72,
+              "mean": 1.36,
               "min": 1.0,
               "p25": 1.05,
               "median": 1.2,
@@ -168,44 +168,327 @@
               "max": 3.32
             },
             "avg_win_to_floor": {
-              "n": 71,
+              "n": 72,
               "mean": 1.47,
               "min": 1.02,
-              "p25": 1.17,
+              "p25": 1.16,
               "median": 1.27,
-              "p75": 1.51,
+              "p75": 1.5,
               "max": 3.68
             },
-            "count": 71
+            "count": 72
+          },
+          "same_industry": {
+            "lowest_win_to_floor": null,
+            "avg_win_to_floor": null,
+            "count": 0,
+            "industry": "光電業",
+            "names": []
+          },
+          "source": "臺灣證券交易所競價拍賣公告之開標結果"
+        },
+        "risk_checklist": [
+          {
+            "kind": "negative",
+            "label": "興櫃近 5 日均量低於 100 張",
+            "flagged": false,
+            "fact": "近 5 日均量 626.0 張（2026-12-24 ~ 2026-12-31）",
+            "source": "櫃買中心興櫃個股歷史行情"
+          },
+          {
+            "kind": "negative",
+            "label": "競拍張數超過興櫃近 5 日均量的 10 倍",
+            "flagged": false,
+            "fact": "競拍 4,392 張，為近 5 日均量的 7.0 倍",
+            "source": "證交所競拍公告、櫃買中心興櫃個股歷史行情"
+          },
+          {
+            "kind": "negative",
+            "label": "競拍底價高於或等於興櫃近期均價",
+            "flagged": false,
+            "fact": "底價 210 元；興櫃近 5 日均價 405.68 元",
+            "source": "證交所競拍公告、櫃買中心興櫃個股歷史行情"
+          },
+          {
+            "kind": "negative",
+            "label": "最近一個月營收較去年同期減少",
+            "flagged": false,
+            "fact": "115/11 營收年增率 162.24%",
+            "source": "公開資訊觀測站月營收（經第三方資料平台彙整）"
+          },
+          {
+            "kind": "negative",
+            "label": "最近一季每股盈餘為負",
+            "flagged": false,
+            "fact": "115.3Q EPS 2.97 元",
+            "source": "公開財務報告（經第三方資料平台彙整）"
+          },
+          {
+            "kind": "negative",
+            "label": "最近年度每股盈餘低於前一年度",
+            "flagged": false,
+            "fact": "民國 114 年 EPS 4.41 元；民國 113 年 EPS -1.28 元",
+            "source": "公開財務報告（年報，經第三方資料平台彙整）"
+          },
+          {
+            "kind": "positive",
+            "label": "競拍底價低於興櫃近期均價",
+            "flagged": true,
+            "fact": "底價 210 元；興櫃近 5 日均價 405.68 元（低 48.2%）",
+            "source": "證交所競拍公告、櫃買中心興櫃個股歷史行情"
+          },
+          {
+            "kind": "positive",
+            "label": "最近一個月營收較去年同期增加",
+            "flagged": true,
+            "fact": "115/11 營收年增率 162.24%",
+            "source": "公開資訊觀測站月營收（經第三方資料平台彙整）"
+          },
+          {
+            "kind": "positive",
+            "label": "最近一季每股盈餘為正",
+            "flagged": true,
+            "fact": "115.3Q EPS 2.97 元",
+            "source": "公開財務報告（經第三方資料平台彙整）"
+          },
+          {
+            "kind": "positive",
+            "label": "最近年度每股盈餘高於前一年度",
+            "flagged": true,
+            "fact": "民國 114 年 EPS 4.41 元；民國 113 年 EPS -1.28 元",
+            "source": "公開財務報告（年報，經第三方資料平台彙整）"
+          }
+        ]
+      },
+      "summary_overview": "【山太士 (3595)】為櫃檯買賣之「初上櫃」競拍案，由永豐金證券主辦。本次競拍數量共 4,392 張，最低投標底價為 210 元（每標單最低預估保證金加處理費約 NT$ 105,400 元）。投標期間為 2027/01/05 至 2027/01/07，預計於 2027/01/11 開標、2027/01/20 撥券掛牌。",
+      "mops": {
+        "mops_prospectus_url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=3595&year=116&mtype=B",
+        "mops_company_url": "https://mops.twse.com.tw/mops/web/t05st03?co_id=3595",
+        "latest_doc_title": "公開說明書（含承銷商評估報告與同業本益比承銷價計算書）"
+      },
+      "peer_pe": {
+        "has_peers": true,
+        "source": "臺灣證券交易所、櫃買中心公開之個股本益比、股價淨值比及殖利率",
+        "data_date": "115/12/31",
+        "avg_pe": 19.9,
+        "median_pe": 15.5,
+        "pe_p25": 11.0,
+        "pe_p75": 22.5,
+        "avg_pb": 2.31,
+        "avg_yield": 3.97,
+        "peer_count": 8,
+        "sampled_peers": [
+          "華宏(8240) PE 17.1x / PB 0.74x",
+          "創為精密(6899) PE 12.4x / PB 1.06x",
+          "單井(3490) PE 6.5x / PB 1.07x",
+          "由田(3455) PE 56.2x / PB 3.16x",
+          "有成精密(4949) PE 13.8x / PB 2.20x",
+          "晶彩科(3535) PE 21.9x / PB 3.32x",
+          "友輝(4933) PE 6.8x / PB 0.73x",
+          "達興材料(5234) PE 24.3x / PB 6.16x"
+        ],
+        "peer_basis": "官方產業別「光電業」＋細分領域「半導體 > 生產製程及檢測設備、平面顯示器 > 擴散膜、增亮膜、導光板、觸控面板 > 膠材」之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）"
+      },
+      "news_filtered_count": 0,
+      "change_badge": "🆕 新增競拍標的"
+    },
+    {
+      "security_name": "瑞宇",
+      "security_code": "6842",
+      "base_code": "6842",
+      "market": "創新板",
+      "issue_type": "創新板初上市",
+      "security_category": "股票 (IPO/現增)",
+      "is_cb": false,
+      "auction_method": "美國標",
+      "bid_start_date": "2027/01/05",
+      "bid_end_date": "2027/01/07",
+      "open_bid_date": "2027/01/11",
+      "listing_date": "2027/01/20",
+      "auction_quantity": "2,225",
+      "min_price": "35",
+      "min_bid_quantity": "1",
+      "max_bid_quantity": "293",
+      "margin_percentage": "50",
+      "processing_fee": "400",
+      "underwriter": "兆豐",
+      "award_fee_rate": "4",
+      "total_award_amount": "0",
+      "status_code": "upcoming",
+      "status_label": "即將開始投標",
+      "days_left": 4,
+      "countdown_text": "距離開始投標還有 4 天",
+      "estimated_min_bid_value": 35000,
+      "estimated_min_margin": 17900,
+      "twse_url": "https://www.twse.com.tw/zh/announcement/auction.html",
+      "company_profile": {
+        "base_code": "6842",
+        "base_name": "瑞宇",
+        "official_industry": "",
+        "industry": "IP設計/IC設計代工服務",
+        "business_scope": "國防航太54.43%、EDA36.89%、其他8.68% (2025年)",
+        "revenue_mix": "國防航太54.43%、EDA36.89%、其他8.68% (2025年)",
+        "capital_text": "",
+        "chairman": "陳慧銘",
+        "founded_date": "94/05/24",
+        "website": "https://www.nexora-tech.com.tw/",
+        "profit_period": "115.3Q",
+        "gross_margin": "59.37%",
+        "operating_margin": "31.67%",
+        "pretax_margin": "33.51%",
+        "roe": "9.17%",
+        "roa": "6.72%",
+        "bps": "19.48",
+        "debt_ratio": "26.42%",
+        "latest_month_label": "115/11",
+        "latest_month_revenue": "1.08 億元",
+        "latest_month_yoy": "90.64%",
+        "accumulated_revenue": "4.89 億元",
+        "accumulated_yoy": "-4.68%",
+        "latest_quarter_label": "115.3Q",
+        "latest_quarter_revenue": "1.64 億元",
+        "latest_quarter_net_income": "41 百萬元",
+        "latest_quarter_eps": "1.71 元",
+        "recent_4q_eps": "5.44 元 (近4季累計)"
+      },
+      "news": [
+        {
+          "title": "瑞宇初創新板上市前現增309萬股案，每股暫定42元、公開申購期間116/1/8~12",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdlkwOHNhcU40NExIdV9nb2wwZkhRaG1Vd0hwajVMemhsSUszdEpaM3BFajVlMmllSmhoMy1FZUZwU3ZPZGYxWW9rb0NtMUpNdkk5azFFZ1BBLWlEM1k2VUFLSUExSGZod1lhaDJDR3FkeW5ZUXYwNWN0R1NiVDJXbWt1dTBRa1Q0Y3p4LV9uak9odw?oc=5",
+          "source": "台視全球資訊網",
+          "published_at": "2026/12/30 21:21",
+          "sort_time": "2026-12-30T21:21:58+08:00"
+        },
+        {
+          "title": "瑞宇:公告本公司董事會決議員工認股權憑證轉換普通股增資基準日",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jVHNFUG1ZT1FrZHVrWVBrZXJxaUpvWEw1N042Q29KY3QzTkw5QnJzYWJQbTZkbGlYdHJValdaWTU1M1NKZUJmUlhkcFNHR3c?oc=5",
+          "source": "鉅亨網",
+          "published_at": "2026/12/28 16:40",
+          "sort_time": "2026-12-28T16:40:26+08:00"
+        },
+        {
+          "title": "瑞宇下月掛牌 承銷價42元",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92am51VU9IN3RmSk9qYVkxRmVsZ1VZYjN5UXpUVjRCRFBJeHd4a2lTV3h6MEhBV05kR0dFNG4yYjFHcVUySHhzSzB6UzFpR1FoR2I5ajkyVVZ6NWPSAWBBVV95cUxNb050bm1hYTJrajhKa2l1LVZqVjBMUTdBQzlCa08tVVZ4R3djaFNMWnRRYlFBM1pXcDhSRlN0Z0dJMjRvcGJyN3NNQnZzZVB5ckRNR0xLLWs5SjlENnhBcEE?oc=5",
+          "source": "經濟日報",
+          "published_at": "2026/12/22 16:00",
+          "sort_time": "2026-12-22T16:00:00+08:00"
+        },
+        {
+          "title": "瑞宇國際1月轉創新板；暫定承銷價每股42元 - 頭條新聞 - 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMnYtbmRCMnAxX3RTT3Q3TEF1QzlRcVpRbFVWdUxpV2F5VVlnN1hpWVQ2S1owa20wbV9ma09NcEFOX09CaWYtOUFQcmhpMWhVY0V1YXRzSHl0S3JnTEs5cjdPM0tRcm9peGxkWEN5bWQ0R3Z1dnh0czBuTnB2NkszejNOS25icmZ5US1ERUNQd0gtdw?oc=5",
+          "source": "MoneyDJ理財網",
+          "published_at": "2026/12/21 11:28",
+          "sort_time": "2026-12-21T11:28:00+08:00"
+        },
+        {
+          "title": "瑞宇國際明年1月登創新板- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxWXVQdXVCMTQzaDBWNEVIQ3RlSF9QUkw2elJZMXdxQkxxOHc3MHl0OE9IbHRHeXhQeUsxLXV6c2lPZ3dCYUduTExlMUhkanJ5TWpWUnY1aXdVUVBLaHlN?oc=5",
+          "source": "工商時報",
+          "published_at": "2026/10/29 15:00",
+          "sort_time": "2026-10-29T15:00:00+08:00"
+        }
+      ],
+      "fact_sheet": {
+        "financials": {
+          "annual": [
+            {
+              "year": "民國 114 年",
+              "roc_year": 114,
+              "revenue_m": 568.0,
+              "net_income_m": 86.0,
+              "eps": 3.77
+            },
+            {
+              "year": "民國 113 年",
+              "roc_year": 113,
+              "revenue_m": 524.0,
+              "net_income_m": 14.0,
+              "eps": 0.63
+            },
+            {
+              "year": "民國 112 年",
+              "roc_year": 112,
+              "revenue_m": 624.0,
+              "net_income_m": -16.0,
+              "eps": -0.76
+            }
+          ],
+          "annual_source": "公開財務報告（年報），經第三方資料平台彙整",
+          "latest_period": "115.3Q",
+          "gross_margin": "59.37%",
+          "operating_margin": "31.67%",
+          "latest_quarter_label": "115.3Q",
+          "latest_quarter_eps": "1.71 元",
+          "latest_month_label": "115/11",
+          "latest_month_revenue": "1.08 億元",
+          "latest_month_yoy": "90.64%",
+          "note": "年度毛利率的歷年資料目前未涵蓋，僅列最新一期；完整數字請見公開說明書。"
+        },
+        "premium": {
+          "floor_price": 35.0,
+          "emerging_avg_price": 69.95,
+          "emerging_days": 5,
+          "emerging_from": "2026-12-24",
+          "emerging_to": "2026-12-31",
+          "discount_pct": 50.0,
+          "source": "證交所競拍公告；櫃買中心興櫃個股歷史行情"
+        },
+        "history": {
+          "window_days": 365,
+          "from": "2026-01-07",
+          "to": "2026-12-31",
+          "all": {
+            "lowest_win_to_floor": {
+              "n": 72,
+              "mean": 1.36,
+              "min": 1.0,
+              "p25": 1.05,
+              "median": 1.2,
+              "p75": 1.38,
+              "max": 3.32
+            },
+            "avg_win_to_floor": {
+              "n": 72,
+              "mean": 1.47,
+              "min": 1.02,
+              "p25": 1.16,
+              "median": 1.27,
+              "p75": 1.5,
+              "max": 3.68
+            },
+            "count": 72
           },
           "same_industry": {
             "lowest_win_to_floor": {
-              "n": 6,
-              "mean": 1.58,
-              "min": 1.01,
-              "p25": 1.07,
-              "median": 1.29,
-              "p75": 1.7,
-              "max": 3.08
+              "n": 9,
+              "mean": 1.82,
+              "min": 1.0,
+              "p25": 1.33,
+              "median": 1.66,
+              "p75": 2.15,
+              "max": 3.22
             },
             "avg_win_to_floor": {
-              "n": 6,
-              "mean": 1.73,
-              "min": 1.13,
-              "p25": 1.17,
-              "median": 1.44,
-              "p75": 1.93,
-              "max": 3.19
+              "n": 9,
+              "mean": 1.96,
+              "min": 1.09,
+              "p25": 1.47,
+              "median": 1.75,
+              "p75": 2.24,
+              "max": 3.63
             },
-            "count": 6,
-            "industry": "生技醫療業",
+            "count": 9,
+            "industry": "IP設計/IC設計代工服務",
             "names": [
-              "泰合",
-              "雲象科技",
-              "基米",
-              "永笙-KY",
-              "泰宗",
-              "心誠鎂"
+              "登豐",
+              "英柏得",
+              "漢測",
+              "耀穎",
+              "頌勝科技",
+              "創新服務",
+              "倍利科",
+              "雅特力-KY",
+              "億而得"
             ]
           },
           "source": "臺灣證券交易所競價拍賣公告之開標結果"
@@ -215,106 +498,125 @@
             "kind": "negative",
             "label": "興櫃近 5 日均量低於 100 張",
             "flagged": false,
-            "fact": "近 5 日均量 1,072.8 張（2026-12-17 ~ 2026-12-23）",
+            "fact": "近 5 日均量 390.4 張（2026-12-24 ~ 2026-12-31）",
             "source": "櫃買中心興櫃個股歷史行情"
           },
           {
             "kind": "negative",
             "label": "競拍張數超過興櫃近 5 日均量的 10 倍",
             "flagged": false,
-            "fact": "競拍 6,337 張，為近 5 日均量的 5.9 倍",
+            "fact": "競拍 2,225 張，為近 5 日均量的 5.7 倍",
             "source": "證交所競拍公告、櫃買中心興櫃個股歷史行情"
           },
           {
             "kind": "negative",
             "label": "競拍底價高於或等於興櫃近期均價",
             "flagged": false,
-            "fact": "底價 130 元；興櫃近 5 日均價 165.19 元",
+            "fact": "底價 35 元；興櫃近 5 日均價 69.95 元",
             "source": "證交所競拍公告、櫃買中心興櫃個股歷史行情"
           },
           {
             "kind": "negative",
             "label": "最近一個月營收較去年同期減少",
-            "flagged": null,
-            "fact": "查無月營收資料",
+            "flagged": false,
+            "fact": "115/11 營收年增率 90.64%",
             "source": "公開資訊觀測站月營收（經第三方資料平台彙整）"
           },
           {
             "kind": "negative",
             "label": "最近一季每股盈餘為負",
-            "flagged": true,
-            "fact": "115.3Q EPS -0.93 元",
+            "flagged": false,
+            "fact": "115.3Q EPS 1.71 元",
             "source": "公開財務報告（經第三方資料平台彙整）"
           },
           {
             "kind": "negative",
             "label": "最近年度每股盈餘低於前一年度",
-            "flagged": true,
-            "fact": "民國 114 年 EPS -2.95 元；民國 113 年 EPS -2.84 元",
+            "flagged": false,
+            "fact": "民國 114 年 EPS 3.77 元；民國 113 年 EPS 0.63 元",
             "source": "公開財務報告（年報，經第三方資料平台彙整）"
           },
           {
             "kind": "positive",
             "label": "競拍底價低於興櫃近期均價",
             "flagged": true,
-            "fact": "底價 130 元；興櫃近 5 日均價 165.19 元（低 21.3%）",
+            "fact": "底價 35 元；興櫃近 5 日均價 69.95 元（低 50.0%）",
             "source": "證交所競拍公告、櫃買中心興櫃個股歷史行情"
           },
           {
             "kind": "positive",
             "label": "最近一個月營收較去年同期增加",
-            "flagged": null,
-            "fact": "查無月營收資料",
+            "flagged": true,
+            "fact": "115/11 營收年增率 90.64%",
             "source": "公開資訊觀測站月營收（經第三方資料平台彙整）"
           },
           {
             "kind": "positive",
             "label": "最近一季每股盈餘為正",
-            "flagged": false,
-            "fact": "115.3Q EPS -0.93 元",
+            "flagged": true,
+            "fact": "115.3Q EPS 1.71 元",
             "source": "公開財務報告（經第三方資料平台彙整）"
           },
           {
             "kind": "positive",
             "label": "最近年度每股盈餘高於前一年度",
-            "flagged": false,
-            "fact": "民國 114 年 EPS -2.95 元；民國 113 年 EPS -2.84 元",
+            "flagged": true,
+            "fact": "民國 114 年 EPS 3.77 元；民國 113 年 EPS 0.63 元",
             "source": "公開財務報告（年報，經第三方資料平台彙整）"
           }
         ]
       },
-      "summary_overview": "【仲恩生醫 (7729)】為集中交易市場之「初上市」競拍案，由台中銀證券主辦。本次競拍數量共 6,337 張，最低投標底價為 130 元（每標單最低預估保證金加處理費約 NT$ 65,400 元）。投標期間為 2026/12/24 至 2026/12/29，預計於 2026/12/31 開標、2027/01/12 撥券掛牌。",
+      "summary_overview": "【瑞宇 (6842)】為創新板之「創新板初上市」競拍案，由兆豐證券主辦。本次競拍數量共 2,225 張，最低投標底價為 35 元（每標單最低預估保證金加處理費約 NT$ 17,900 元）。投標期間為 2027/01/05 至 2027/01/07，預計於 2027/01/11 開標、2027/01/20 撥券掛牌。",
       "mops": {
-        "mops_prospectus_url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=7729&year=115&mtype=B",
-        "mops_company_url": "https://mops.twse.com.tw/mops/web/t05st03?co_id=7729",
-        "latest_doc_title": "公開說明書"
+        "mops_prospectus_url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=6842&year=116&mtype=B",
+        "mops_company_url": "https://mops.twse.com.tw/mops/web/t05st03?co_id=6842",
+        "latest_doc_title": "公開說明書（含承銷商評估報告與同業本益比承銷價計算書）"
       },
       "peer_pe": {
         "has_peers": true,
         "source": "臺灣證券交易所、櫃買中心公開之個股本益比、股價淨值比及殖利率",
-        "data_date": "115/12/30",
-        "avg_pe": 31.7,
-        "median_pe": 32.1,
-        "pe_p25": 11.9,
-        "pe_p75": 51.1,
-        "avg_pb": 2.99,
-        "avg_yield": 1.63,
-        "peer_count": 3,
+        "data_date": "115/12/31",
+        "avg_pe": 44.0,
+        "median_pe": 43.9,
+        "pe_p25": 32.6,
+        "pe_p75": 60.0,
+        "avg_pb": 3.74,
+        "avg_yield": 1.36,
+        "peer_count": 7,
         "sampled_peers": [
-          "訊聯(1784) PE 51.1x / PB 2.32x",
-          "長聖(6712) PE 32.1x / PB 5.12x",
-          "和迅(6986) PE 11.9x / PB 1.53x"
+          "億而得(6423) PE 73.3x / PB 5.20x",
+          "巨有科技(8227) PE 37.7x / PB 5.44x",
+          "世芯-KY(3661) PE 43.9x / PB 5.37x",
+          "全訊(5222) PE 57.2x / PB 2.62x",
+          "群聯(8299) PE 5.3x / PB 3.42x",
+          "智原(3035) PE 62.9x / PB 2.76x",
+          "凌陽(2401) PE 27.5x / PB 1.35x"
         ],
-        "peer_basis": "細分領域「再生醫療 > 幹細胞開發」之上市櫃公司，共 3 家（排除虧損或本益比逾 100 倍者）；同官方產業別的同業不足，已納入同細分領域的其他產業別公司"
+        "peer_basis": "官方產業別「同標的」＋細分領域「半導體 > IP設計/IC設計代工服務」之上市櫃公司，共 7 家（排除虧損或本益比逾 100 倍者）"
       },
-      "news_filtered_count": 0
+      "news_filtered_count": 0,
+      "change_badge": "🆕 新增競拍標的"
     }
   ],
   "disclaimer": "本服務僅為公開市場資訊之自動化彙整與歷史統計工具，內容不構成任何投資建議、買賣推介或獲利保證，投資人應獨立判斷並自負盈虧。",
   "changes": {
-    "has_changes": false,
-    "new_items": [],
+    "has_changes": true,
+    "new_items": [
+      {
+        "security_code": "3595",
+        "security_name": "山太士",
+        "status_label": "即將開始投標"
+      },
+      {
+        "security_code": "6842",
+        "security_name": "瑞宇",
+        "status_label": "即將開始投標"
+      }
+    ],
     "status_changed_items": [],
-    "summary_list": []
+    "summary_list": [
+      "🆕 新增競拍標的：山太士 (3595) — 目前狀態「即將開始投標」",
+      "🆕 新增競拍標的：瑞宇 (6842) — 目前狀態「即將開始投標」"
+    ]
   }
 }

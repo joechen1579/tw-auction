@@ -1,11 +1,36 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "years": [
   "2026",
   "2025",
   "2024"
  ],
  "records": [
+  {
+   "key": "7729_2026-12-31",
+   "code": "7729",
+   "name": "仲恩生醫",
+   "market": "集中交易市場",
+   "underwriter": "台中銀",
+   "bid_start": "2026-12-24",
+   "bid_end": "2026-12-29",
+   "open_date": "2026-12-31",
+   "listing_date": "2027-01-12",
+   "floor_price": 130.0,
+   "auction_lots": 6337.0,
+   "qualified_lots": 7015.0,
+   "lowest_win": 130.56,
+   "highest_win": 153.0,
+   "avg_win": 135.98,
+   "award_fee_pct": 5.0,
+   "processing_fee": 400.0,
+   "listing_close": null,
+   "listing_close_date": null,
+   "bid_multiple": 1.11,
+   "cost_per_lot": null,
+   "diff_per_lot": null,
+   "diff_pct": null
+  },
   {
    "key": "8345_2026-12-29",
    "code": "8345",
