@@ -1,7 +1,7 @@
 {
   "edition": "subscriber",
-  "updated_at": "2027-01-01 09:54:54 (TST)",
-  "reference_date": "2027/01/01",
+  "updated_at": "2027-01-02 09:59:05 (TST)",
+  "reference_date": "2027/01/02",
   "source_url": "https://www.twse.com.tw/zh/announcement/auction.html",
   "stats": {
     "total_active": 2,
@@ -36,8 +36,8 @@
       "total_award_amount": "0",
       "status_code": "upcoming",
       "status_label": "即將開始投標",
-      "days_left": 4,
-      "countdown_text": "距離開始投標還有 4 天",
+      "days_left": 3,
+      "countdown_text": "距離開始投標還有 3 天",
       "estimated_min_bid_value": 210000,
       "estimated_min_margin": 105400,
       "twse_url": "https://www.twse.com.tw/zh/announcement/auction.html",
@@ -72,13 +72,6 @@
         "recent_4q_eps": "7.49 元 (近4季累計)"
       },
       "news": [
-        {
-          "title": "《DJ專訪》山太士靠`Me First`搶進AI測試、先進封裝",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRmc5ckI1TWlFYUF6ZlF5WmQ3cDNSdDg5T2hpSXRFM21rZDMyRDQwc3JmQzdVX3pCNW9HZndpUnpNX0Yta1pOazhheW52R3FleDRFbFJGT1A3QlZSVUNNNFkyalFUal9SM3BzN0dlN2dla3IyU3RKaUlab2Z4OEQtM2J5NWxjTTBhTzhCcklEX0dUMWQ3QmllUDJOLU8?oc=5",
-          "source": "台視全球資訊網",
-          "published_at": "2026/12/31 12:17",
-          "sort_time": "2026-12-31T12:17:52+08:00"
-        },
         {
           "title": "《DJ專訪》山太士靠`Me First`搶進AI測試、先進封裝 - 頭條新聞 - 新聞",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORVZQLUxTQVo5R3hVOEZ2QW1tUTIyUXlYV1puREMyTWVBVTRKMkctbFFUZUNjVVlXak81TVpRa0Y4NDEwdEhhNE1JN3FTdjNGRkI0d2ZYb05GOG9kWmdPaUR5Y29ydkxzRDZlNVdPOEo0QzNOcW1CTkdOcDZ1QVlldEVLSXZad3FhT1h6MEJFbmJidw?oc=5",
@@ -289,8 +282,7 @@
         ],
         "peer_basis": "官方產業別「光電業」＋細分領域「半導體 > 生產製程及檢測設備、平面顯示器 > 擴散膜、增亮膜、導光板、觸控面板 > 膠材」之上市櫃公司，取股本規模最接近的 8 家（排除虧損或本益比逾 100 倍者）"
       },
-      "news_filtered_count": 0,
-      "change_badge": "🆕 新增競拍標的"
+      "news_filtered_count": 1
     },
     {
       "security_name": "瑞宇",
@@ -316,19 +308,19 @@
       "total_award_amount": "0",
       "status_code": "upcoming",
       "status_label": "即將開始投標",
-      "days_left": 4,
-      "countdown_text": "距離開始投標還有 4 天",
+      "days_left": 3,
+      "countdown_text": "距離開始投標還有 3 天",
       "estimated_min_bid_value": 35000,
       "estimated_min_margin": 17900,
       "twse_url": "https://www.twse.com.tw/zh/announcement/auction.html",
       "company_profile": {
         "base_code": "6842",
         "base_name": "瑞宇",
-        "official_industry": "",
-        "industry": "IP設計/IC設計代工服務",
-        "business_scope": "國防航太54.43%、EDA36.89%、其他8.68% (2025年)",
+        "official_industry": "半導體業",
+        "industry": "半導體業（IP設計/IC設計代工服務）",
+        "business_scope": "國防航太控制、通訊模組、半導體晶片設計驗證平台(EDA)、金融科技及其他產品服務",
         "revenue_mix": "國防航太54.43%、EDA36.89%、其他8.68% (2025年)",
-        "capital_text": "",
+        "capital_text": "2.43 億元",
         "chairman": "陳慧銘",
         "founded_date": "94/05/24",
         "website": "https://www.nexora-tech.com.tw/",
@@ -360,11 +352,11 @@
           "sort_time": "2026-12-30T21:21:58+08:00"
         },
         {
-          "title": "瑞宇:公告本公司董事會決議員工認股權憑證轉換普通股增資基準日",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jVHNFUG1ZT1FrZHVrWVBrZXJxaUpvWEw1N042Q29KY3QzTkw5QnJzYWJQbTZkbGlYdHJValdaWTU1M1NKZUJmUlhkcFNHR3c?oc=5",
+          "title": "瑞宇:公告本公司股務代理機構名稱、辦事處所及聯絡電話",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DbDJyVktELS1CbG9EV09BVlpMYy1DenN2RzNiMWN4UlBpcWNReGRORjVqY1dCb1JHQU1hYVQ3eFBCUFRIUTJrUm94YzlLOTQ?oc=5",
           "source": "鉅亨網",
-          "published_at": "2026/12/28 16:40",
-          "sort_time": "2026-12-28T16:40:26+08:00"
+          "published_at": "2026/12/30 17:42",
+          "sort_time": "2026-12-30T17:42:18+08:00"
         },
         {
           "title": "瑞宇下月掛牌 承銷價42元",
@@ -374,18 +366,18 @@
           "sort_time": "2026-12-22T16:00:00+08:00"
         },
         {
+          "title": "瑞宇打入新思科技供應鏈- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kOHU3RWVsbkczXy1la004dzNrME5HanFhaWlQMVVteDlSSS1DbUxfSGNfZkg4YUdva1p6MGZFMW1uNVliUkc0SWVCV0lZbG1COUFRS3dVdjVVVjdIRWIw?oc=5",
+          "source": "工商時報",
+          "published_at": "2026/12/22 16:00",
+          "sort_time": "2026-12-22T16:00:00+08:00"
+        },
+        {
           "title": "瑞宇國際1月轉創新板；暫定承銷價每股42元 - 頭條新聞 - 新聞",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMnYtbmRCMnAxX3RTT3Q3TEF1QzlRcVpRbFVWdUxpV2F5VVlnN1hpWVQ2S1owa20wbV9ma09NcEFOX09CaWYtOUFQcmhpMWhVY0V1YXRzSHl0S3JnTEs5cjdPM0tRcm9peGxkWEN5bWQ0R3Z1dnh0czBuTnB2NkszejNOS25icmZ5US1ERUNQd0gtdw?oc=5",
           "source": "MoneyDJ理財網",
           "published_at": "2026/12/21 11:28",
           "sort_time": "2026-12-21T11:28:00+08:00"
-        },
-        {
-          "title": "瑞宇國際明年1月登創新板- 日報",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxWXVQdXVCMTQzaDBWNEVIQ3RlSF9QUkw2elJZMXdxQkxxOHc3MHl0OE9IbHRHeXhQeUsxLXV6c2lPZ3dCYUduTExlMUhkanJ5TWpWUnY1aXdVUVBLaHlN?oc=5",
-          "source": "工商時報",
-          "published_at": "2026/10/29 15:00",
-          "sort_time": "2026-10-29T15:00:00+08:00"
         }
       ],
       "fact_sheet": {
@@ -478,7 +470,7 @@
               "max": 3.63
             },
             "count": 9,
-            "industry": "IP設計/IC設計代工服務",
+            "industry": "半導體業",
             "names": [
               "登豐",
               "英柏得",
@@ -592,31 +584,16 @@
           "智原(3035) PE 62.9x / PB 2.76x",
           "凌陽(2401) PE 27.5x / PB 1.35x"
         ],
-        "peer_basis": "官方產業別「同標的」＋細分領域「半導體 > IP設計/IC設計代工服務」之上市櫃公司，共 7 家（排除虧損或本益比逾 100 倍者）"
+        "peer_basis": "官方產業別「半導體業」＋細分領域「半導體 > IP設計/IC設計代工服務」之上市櫃公司，共 7 家（排除虧損或本益比逾 100 倍者）"
       },
-      "news_filtered_count": 0,
-      "change_badge": "🆕 新增競拍標的"
+      "news_filtered_count": 0
     }
   ],
   "disclaimer": "本服務僅為公開市場資訊之自動化彙整與歷史統計工具，內容不構成任何投資建議、買賣推介或獲利保證，投資人應獨立判斷並自負盈虧。",
   "changes": {
-    "has_changes": true,
-    "new_items": [
-      {
-        "security_code": "3595",
-        "security_name": "山太士",
-        "status_label": "即將開始投標"
-      },
-      {
-        "security_code": "6842",
-        "security_name": "瑞宇",
-        "status_label": "即將開始投標"
-      }
-    ],
+    "has_changes": false,
+    "new_items": [],
     "status_changed_items": [],
-    "summary_list": [
-      "🆕 新增競拍標的：山太士 (3595) — 目前狀態「即將開始投標」",
-      "🆕 新增競拍標的：瑞宇 (6842) — 目前狀態「即將開始投標」"
-    ]
+    "summary_list": []
   }
 }
